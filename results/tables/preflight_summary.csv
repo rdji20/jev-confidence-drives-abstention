@@ -1,0 +1,2 @@
+n_items,reps,p_same_choice_all_reps,mean_within_item_sd_prob,max_within_item_sd_prob,mean_within_item_sd_pmax,accuracy,J_minus_linear_pmax_maxabs,corr_J_pmax,model_version,mean_input_tokens
+100,10,0.84,0.012010977528189826,0.04840798832148815,0.01707043265157308,0.57,0.020000000000000018,0.9996675148159878,jev-1.13.0,383.49

@@ -1,0 +1,1001 @@
+question_index,n_correct,n_runs,difficulty_score,question
+0,20,20,1.0,Who received the IEEE Frank Rosenblatt Award in 2010?
+1,20,20,1.0,Who was awarded the Oceanography Society's Jerlov Award in 2018?
+2,20,20,1.0,"What's the name of the women's liberal arts college in Cambridge, Massachusetts?"
+3,20,20,1.0,In whose honor was the Leipzig 1877 tournament organized?
+4,20,20,1.0,"According to Karl Küchler, what did Empress Elizabeth of Austria's favorite sculpture depict, which was made for her villa Achilleion at Corfu?"
+5,6,20,0.3,"How much money, in euros, was the surgeon held responsible for Stella Obasanjo's death ordered to pay her son?"
+6,4,20,0.2,"What were the month and year when Obama told Christianity Today, ""I am a Christian, and I am a devout Christian. I believe in the redemptive death and resurrection of Jesus Christ""?"
+7,13,20,0.65,"Who appointed the Chief Justice of India, Mirza Hameedullah Beg, in 1977?"
+8,20,20,1.0,What is the name of the former Prime Minister of Iceland who worked as a cabin crew member until 1971?
+9,20,20,1.0,To whom did Mehbooba Mufti Sayed contest the 2019 Lok Sabha elections and lose?
+10,10,20,0.5,"How many fouls did Inter commit in the Champions League final match between Bayern and Inter on May 23, 2010?"
+11,5,20,0.25,What year did the Lego part with ID gal56 first release?
+12,7,20,0.35,In which year did the Japanese scientist Koichi Mizushima receive the Kato Memorial Prize?
+13,19,20,0.95,In which year did Melbourne's Monash Gallery of Art (MGA) rebrand and become the Museum of Australian Photography (MAPh)?
+14,20,20,1.0,"Who requested the Federal Aviation Administration (FAA) implement a 900 sq mi (2,300 km2) temporary flight restriction zone over the operations areas of the Deepwater Horizon?"
+15,20,20,1.0,What signature piece of the MOBA did Scott Wilson discover on the curb between two trash cans?
+16,20,20,1.0,"What player scored all the conversions for Spain in the rugby match between Spain and Romania that was part of the 2022 Rugby Europe Championship on February 27, 2022?"
+17,6,20,0.3,"What is the surname of the psychiatrist who prescribes medication for Marie Hanson for her periodic blackouts in Season 1, Episode 20 of Ally McBeal?"
+18,20,20,1.0,What is the British-American kickboxer Andrew Tate's kickboxing name?
+19,20,20,1.0,What position was John Gilbert Layton appointed to in Quebec from 1969 until 1970?
+20,20,20,1.0,Who won the Gerard P. Kuiper Prize in 2001?
+21,0,20,0.0,"Which streamer won the ""Best VTuber Streamer"" award at The Streamer Awards in 2022?"
+22,20,20,1.0,"What did Daemon Targaryen say to Rhaenyra about living life in fear in Episode 4, Season 1 of House of the Dragon?"
+23,20,20,1.0,On which U.S. TV station did the Canadian reality series *To Serve and Protect* debut?
+24,20,20,1.0,"What instrument did Alec Aitken play well enough for a professional musician to remark, ""Aitken is the most accomplished amateur musician I have ever known""?"
+25,13,20,0.65,"On what day, month, and year did Tara Chand (a politician and a Dalit leader from Jammu and Kashmir) resign from the Indian National Congress in support of Ghulam Nabi Azad?"
+26,12,20,0.6,What was the strike rate of Harbhajan Singh in the final match of IPL 2015?
+27,20,20,1.0,"In the lore of Dungeons and Dragons, what is the name of the fortress in the Astral Plane used as a lair by the red great wyrm Ashardalon?"
+28,20,20,1.0,In which episode and season of South Park does Bill Cosby (BSM-471) first appear? Give me the number and title.
+29,20,20,1.0,"The WWI Q-Ship ""Salvia"" was partially reconstructed with a false counter-stern to resemble what kind of ship?"
+30,19,20,0.95,Which district in Kashmir was originally known as Panwangam?
+31,13,20,0.65,"In 1810, François Aimé Louis Dumoulin published a collection of how many engravings themed on the journey of ""Robinson Crusoe""?"
+32,2,20,0.1,"What day, month, and year was Carrie Underwood's album ""Cry Pretty"" certified Gold by the RIAA?"
+33,20,20,1.0,"In the series ""El guardián invisible,"" who portrays the character Alfonso Álvarez de Toledo?"
+34,9,20,0.45,"On what day, month, and year was David Sweet, Canadian politician, born?"
+35,0,20,0.0,"From which high school did the first female governor of Hawaii, United States, graduate?"
+36,11,20,0.55,"In which month and year did Khusro Bakhtiar (former Federal Minister for Planning, Development, and Reforms, Pakistan) announce that the government was considering establishing a Pak-China business council to promote the private sector's role in the China-Pakistan Economic Corridor (CPEC)?"
+37,20,20,1.0,What is the first and last name of the woman whom the British linguist Bernard Comrie married in 1985?
+38,15,20,0.75,What are the first names and surnames of the figure skaters who came 21st in the ice dance category at the 2022 Winter Olympics in Beijing?
+39,4,20,0.2,What is the name of the kibbutz that Simon Le Bon lived on in 1978?
+40,10,20,0.5,Who won the 1991 Ig Nobel Prize for Peace?
+41,20,20,1.0,"Why did David Chow come to Genoa City on ""The Young and the Restless""?"
+42,20,20,1.0,"In which season and episode of Archer does Sterling go into a rampage? Give me the season, number, and title of the episode."
+43,13,20,0.65,"On what day, month, and year was Algerian artist Mohammed Racim born?"
+44,8,20,0.4,"How many original artworks were shown in the Society of Illustrators' first ""Annual Exhibition""?"
+45,11,20,0.55,In what year was Eugenius Aristides Nisbet elected to the Georgia House of Representatives?
+46,10,20,0.5,What day/month/year was it announced that the politician Ibrahim Rugova had been diagnosed with lung cancer?
+47,19,20,0.95,"In 2022, which university did Honda Battle of the Bands (HBOB) select to be the first-ever HBCU campus to host the in-person event?"
+48,20,20,1.0,"Who wrote the lyrics to ""Dream Serenade,"" the opening theme song for the radio program ""The American Album of Familiar Music""?"
+49,12,20,0.6,In what year did Etta Cone last visit Europe?
+50,10,20,0.5,"What day, month, and year was Vladislav Kaborda born?"
+51,5,20,0.25,In what year was John Williams inducted into the Classical Music Hall of Fame?
+52,19,20,0.95,On which month and day was the 1985 St. Louis mayoral election held?
+53,6,20,0.3,How many units of the Infanterikanonvagn 72 (1952) were delivered to the Swedish army from 1953 to 1954?
+54,11,20,0.55,"In which year did Askham Richard, the village in the North of England, first become a conservation area?"
+55,9,20,0.45,What are the GPS coordinates of Malawi?
+56,20,20,1.0,"On which day, month, and year did the Hubble Telescope enter a partial safe mode following suspected hardware problems in its most advanced instrument, the Wide Field Camera 3 instrument?"
+57,20,20,1.0,"Before 2013, what was the municipal division of Gusevsky District in Kaliningrad Oblast incorporated as?"
+58,20,20,1.0,"What were Martin Haspelmath's and Michael Cysouw's respective affiliations when they authored ""Identifying Semantic Role Clusters and Alignment Types via Microrole Coexpression Tendencies""?"
+59,20,20,1.0,Who was Racing's top scorer in the Copa Libertadores 1967?
+60,17,20,0.85,"What were the date, month, and year of death of the former PM of J&K, Mehr Chand Mahajan?"
+61,20,20,1.0,What was Beloit College's Center for the Sciences renamed in 2017?
+62,20,20,1.0,"From which dealer's shop did the Florentine authorities buy the ""Pitti Tondo"" in 1823?"
+63,20,20,1.0,Who was the director of the Lebedev Physical Institute of the Russian Academy of Sciences between 1951 and 1972?
+64,9,20,0.45,In what year was Alain Stanké made a member of the Order of Canada?
+65,0,20,0.0,"What are the first and last names of the scientist who collaborated with Vincent Joseph Schaefer to issue the U.S. patent for ""Method and Apparatus for Producing Aerosols"" in 1943?"
+66,20,20,1.0,"Who was the Swedish footballer who spent his entire career as a winger for the club GAIS in the Swedish Allsvenskan from 1949 to 1960 and passed away on February 26, 2017?"
+67,20,20,1.0,What is the name of the statue that Rosemarie Trockel made for the city of Frankfurt in 1994?
+68,18,20,0.9,What team finished with 38 points at the end of the 2021-2022 Premier League season?
+69,18,20,0.9,What position was Everton in when Rafael Benítez was sacked in the 2021-22 Premier League season?
+70,3,20,0.15,"In which year was the municipality of Sonsón, Antioquia, Colombia, founded?"
+71,17,20,0.85,Who replaced Don Santos in the band group Immature?
+72,20,20,1.0,"In Season 3 of the American version of ""The Circle,"" in which episode did Vince enter the game?"
+73,8,20,0.4,What is the length in meters of Abdullah Bridge in Srinagar?
+74,8,20,0.4,How many acres did the University of Alabama purchase to expand its campus in 2010?
+75,7,20,0.35,In which district of Uttarakhand was Ila Pant (an Indian politician) born?
+76,0,20,0.0,At which university was the mechanical engineer Gang Chen an assistant professor from 1993 to 1997?
+77,6,20,0.3,How many medals did Ken Skupski win representing England at the 2010 Commonwealth Games in Delhi?
+78,11,20,0.55,Who replaced Bradie Tennell in the 2021 Skate America?
+79,1,20,0.05,"Which nobleman did Caravaggio beat on November 28, 1600?"
+80,0,20,0.0,What company was Natasha Merle a civil rights fellow at from 2013 to 2015 in New York City?
+81,3,20,0.15,"What year was the municipality of San Francisco, Antioquia, Colombia, founded?"
+82,4,20,0.2,"According to Henry Scadding, author of ""Toronto of Old,"" how many people died on the HMS Ontario in 1780?"
+83,9,20,0.45,"In which month and year was it reported that the German Defense Ministry planned to replace its Tornado aircraft with a purchase of 30 Boeing F/A-18E/F Super Hornets, 15 EA-18G Growlers, and 55 Eurofighter Typhoons?"
+84,20,20,1.0,"How many corners did Barcelona take in the Champions League semi-final match between Barcelona and Milan on April 27, 2006?"
+85,20,20,1.0,Which two scientists (first and last names) are credited with first isolating *Azotobacter salinestris* from saline soils?
+86,20,20,1.0,Which Venetian artist painted the portrait of Maria Theresia Walburga Amalia Christina in 1730?
+87,8,20,0.4,"On what day, month, and year was David Russell Wartinbee, a Republican politician from Wisconsin in the United States who served in the Wisconsin State Assembly from 1961 to 1967, born?"
+88,20,20,1.0,What version of Dota 2 was The International 2016 played on?
+89,14,20,0.7,On which month and year were the names of the suspects in the Sagar-Runi murder case announced by Home Minister MK Alamgir?
+90,9,20,0.45,"What is the forest cover area of Tamil Nadu in square kilometers, according to the India State of Forest Report 2019?"
+91,0,20,0.0,In which year was production started for the Crayola color with hexadecimal code #D9E650?
+92,9,20,0.45,"What is the exact date when the first CRISPR-edited babies were reportedly born, according to a 2019 *Nature* article?"
+93,8,20,0.4,"On June 24, 2018, how many more votes did the winning candidate get in total than Muharrem İnce?"
+94,0,20,0.0,"What is the surname of the individual who won the Gordon E. Moore Medal, an award given yearly by the Society of Chemical Industry to someone who has displayed early career success involving innovation in chemical industries, in 2006?"
+95,9,20,0.45,What disease was Elizabeth Esteve-Coll diagnosed with that forced her to step down as Vice-Chancellor of the University of East Anglia?
+96,6,20,0.3,"What day, month, and year was Notepad++ version 7.8.8 released?"
+97,9,20,0.45,What is the name F.R.I.D.A. an acronym for in Critical Role Campaign 3?
+98,10,20,0.5,"In which month and year did Dolly the sheep give birth to her first lamb, Bonnie?"
+99,20,20,1.0,Which architects designed the Abasto?
+100,2,20,0.1,What drag family was Monét X Change originally a member of before starting her own?
+101,9,20,0.45,"What day, month, and year did Sara Duterte resign from Lakas-CMD?"
+102,10,20,0.5,How old was Kara Walker when she first received the MacArthur Fellowship?
+103,12,20,0.6,How many houses did the village of Bure Nangal in Batala have according to the 2011 Census of India?
+104,14,20,0.7,What was the original surname of conductor David Randolph?
+105,20,20,1.0,Who won the American Mathematical Society David P. Robbins Prize in 2010?
+106,10,20,0.5,"What were the day, month, and year the first wooden roller coaster manufactured by Rocky Mountain Construction officially opened?"
+107,6,20,0.3,Which award did Reza Aslan receive in 2014?
+108,20,20,1.0,Who laid the foundation stone of Jamia Millia Islamia?
+109,1,20,0.05,In what city did Marina Abramović perform Rhythm 4 (1974)?
+110,12,20,0.6,"On what day, month, and year was former Bangladeshi Inspector General Benazir Ahmed born?"
+111,12,20,0.6,"What were the day, month, and year when Britannica released a Google Chrome extension, ""Britannica Insights,"" which shows snippets of information from Britannica Online whenever the user performs a Google search, in a box to the right of Google's results?"
+112,20,20,1.0,What patch removed the Silver Armor from the crafting recipe for Jungle Armor in Terraria?
+113,1,20,0.05,Which university gave El Anatsui an honorary doctorate in 2016?
+114,7,20,0.35,"The Jensen Interceptor (1950), produced from 1950 to 1957, had a wheelbase measurement of what in millimeters?"
+115,8,20,0.4,"What is the ChemSpider ID of Axitinib, a small molecule tyrosine kinase inhibitor developed by Pfizer?"
+116,11,20,0.55,"In which year did Fazal Ilahi Chaudhry, former Speaker of the National Assembly of Pakistan, join the Muslim League?"
+117,8,20,0.4,"Tell me the day, month, and year President Bujar Nishani became Minister of Interior."
+118,12,20,0.6,"What were the month, date, and year when the South Korean Supreme Court legalized conscientious objection as a basis for rejecting compulsory military service?"
+119,13,20,0.65,"What were the names of the two puppets that appeared in Atlanta, Georgia-based Round Table Pizza's TV commercials from 2003 to 2005?"
+120,9,20,0.45,"On what day, month, and year did The Palmolive Hour radio program stop being broadcast on NBC?"
+121,14,20,0.7,"What year was the municipality of Belmira, Antioquia, Colombia, founded?"
+122,19,20,0.95,Name the school where the Kusumbai Motichand Planetarium was established in Pune in 1954.
+123,8,20,0.4,In what month and year did Billy Miller earn a Daytime Emmy nomination for his portrayal of Jason Morgan in the category of Outstanding Lead Actor?
+124,20,20,1.0,What week was Katie Sapienza eliminated in Season 1 of The Bachelor?
+125,20,20,1.0,"In the oracle card deck created by Kyle Gray titled ""The 22 Archangels Oracle,"" how many cards are in the deck?"
+126,6,20,0.3,In which year was G. S. Mahajan appointed as the Vice Chancellor of Delhi University?
+127,19,20,0.95,"In February 2017, what board did Governor Larry Hogan nominate Wes Moore to serve on?"
+128,20,20,1.0,What is the name of the contestant who was the 4th runner-up at Miss Supranational 2013?
+129,9,20,0.45,"What day, month, and year did Salvador Dalí's mother pass away?"
+130,11,20,0.55,What are the three cities where Arvind Kejriwal spent most of his childhood?
+131,17,20,0.85,In what month and year did Jacques Frédéric Français publish a work in which he gave a geometric representation of complex numbers with interesting applications?
+132,19,20,0.95,Kiyoshi Oka entered the Imperial University of Kyoto in 1922 to study what subject?
+133,20,20,1.0,How many daughters did the mathematician Hsien-Chung Wang have?
+134,20,20,1.0,What was the first and last name of the third director of the Metropolitan Museum of Art?
+135,20,20,1.0,Who set the world record for the longest time spent in a snow globe in 2007?
+136,11,20,0.55,"How many drivers participated in the overnight study in the research paper titled ""Detecting Driver Mental Fatigue Based on EEG Alpha Power Changes During Simulated Driving"" by Faramarz Gharagozlou et al.?"
+137,15,20,0.75,What year did Jasper Johns commission Richard Serra to make a splash piece?
+138,3,20,0.15,"At which college in Pune did the 7th Chief Justice of India, P. B. Gajendragadkar, study for his M.A.?"
+139,8,20,0.4,"What phrase did Bird Person say to Morty in his native language about making the right choice or the one that lets you sleep at night in Season 1, Episode 11?"
+140,20,20,1.0,"The ""Un'alma innamorata"" was written by what composer in 1707?"
+141,20,20,1.0,What is the name of the individual in whose memory the Taj Mahal was built by Mughal Emperor Shah Jahan?
+142,2,20,0.1,What was the name of the other collection released by Undercover in 2016 alongside 'The Greatest'?
+143,17,20,0.85,"What is the name of the district with the Regional Transport Office (RTO) code SK-06 in Sikkim, India?"
+144,20,20,1.0,Who was the architect of Leamington who designed the church of St. John the Baptist that was built between 1877 and 1878?
+145,10,20,0.5,"On what day, month, and year did NHK Hall, located in Shibuya Ward, Tokyo, start operation?"
+146,7,20,0.35,"From what year to what year did the Ethiopian politician Billene Seyoum Woldeyes study International Relations at the University of British Columbia, Vancouver?"
+147,4,20,0.2,What was the 2018 Word of the Year according to the American Dialect Society?
+148,20,20,1.0,With which political party was Karl Wilhelm Rudolf von Bennigsen associated?
+149,20,20,1.0,How many losses did Adolf Anderssen have in his 1864 chess match against Berthold Suhle?
+150,20,20,1.0,"What is Harees, a famous dish of Armenia and the Arabian Peninsula, called in Zanzibar?"
+151,18,20,0.9,What was the name of Helmut Lang's solo exhibition in Vienna in 2017?
+152,8,20,0.4,"In what year was the Ajah campus of Pan-Atlantic University (Lagos, Nigeria) completed?"
+153,20,20,1.0,What was the name of the director of the Clayman Institute for Gender Research from 1997 to 2001?
+154,20,20,1.0,Who was the first female chemist to receive the Francis P. Garvan-John M. Olin Medal?
+155,19,20,0.95,In which two fields of study did computer scientist Nancy Amato receive two bachelor's degrees from Stanford University in 1986?
+156,20,20,1.0,In which episode and season of South Park is Mr. Mackey's first appearance? Please give me the number and title.
+157,5,20,0.25,For how many days was Frida Kahlo's first solo exhibit held?
+158,10,20,0.5,"What were the month, day, and year that Thomas Randolph wrote to the Earl of Leicester, stating that he was unable and unwilling to commit his opinions on Mary's actions on paper for fear of appearing ""malicieus foolyshe and unadvised""?"
+159,20,20,1.0,"How many DLCs were released for Elder Scrolls V: Skyrim as of December 5, 2012?"
+160,20,20,1.0,Who was the first person to be an American diplomatic minister to Romania and Serbia?
+161,2,20,0.1,What prize was El Anatsui awarded in 1998 in Osaka?
+162,12,20,0.6,What year did the Victoria and Albert Museum buy the small vacant triangle of land opposite its main entrance to ensure that the view from Thurloe Square could never be obscured by new buildings?
+163,11,20,0.55,"In the crest of the Agnew clan, what animal is depicted ""issuant and regardant Proper""?"
+164,8,20,0.4,"Give me the DOI of the paper ""New avenues and challenges in semantic map research."""
+165,20,20,1.0,What were the names of the two presenters of the 16th edition of the Miss World pageant?
+166,9,20,0.45,"What month, day, and year did Southeastern Louisiana University retire Robin Roberts' jersey?"
+167,1,20,0.05,"What month, day, and year did Briana Scurry marry Chryssa Zizos?"
+168,6,20,0.3,In what year did conductor David Randolph graduate from City College of New York?
+169,7,20,0.35,"What day, month, and year did Australian politician John Joseph Hall die?"
+170,13,20,0.65,"In which year was Motaz Azaiza named Man of the Year by GQ Middle East, with editor Ahmad Ali Swaid?"
+171,19,20,0.95,"On what day, month, and year did Mereta Mita die, and what was the reason behind her death?"
+172,10,20,0.5,What is the boiling point of the element dysprosium in Fahrenheit?
+173,7,20,0.35,"In which year did Atul Gawande earn an M.A. in Philosophy, Politics and Economics (PPE) from Balliol College, Oxford?"
+174,2,20,0.1,During which Mob Psycho 100 Season 1 episode does Teru meet Mob?
+175,16,20,0.8,In what year did computer scientist Dana Angluin join the faculty at Yale University?
+176,0,20,0.0,"Toronto mayors Sir Adam Wilson (Mayor from 1859-1861), John George Bowes (Mayor from 1861-1864), and Francis Henry Medcalf (Mayor from 1864-1867) were elected to office by which body?"
+177,20,20,1.0,Who won the Emil Artin Junior Prize in Mathematics in 2009?
+178,20,20,1.0,At what zoo did August Scherl demonstrate his gyro-monorail to the public?
+179,10,20,0.5,How many egg-shaped layers of float glass is William Cochran's sculpture *Pillar of Fire* made of?
+180,0,20,0.0,Which city in Athens was Foivos Delivorias born in?
+181,19,20,0.95,"In the British drama series Happy Valley, in which season and episode is Kirsten McAskill murdered by Royce?"
+182,9,20,0.45,"On what day, month, and year was Harold Shipman married to Primrose May Oxtoby?"
+183,20,20,1.0,Who was the first cardiologist in Kashmir?
+184,10,20,0.5,In which year did Maharaj Kishan Bhan (an Indian pediatrician and clinical scientist) receive the Padma Bhushan for civil services?
+185,0,20,0.0,"On what day, month, and year was Vladas Mironas, the 14th Prime Minister of Lithuania, born?"
+186,2,20,0.1,In which episode and season of Rick and Morty is Jerry floating around for 10 hours? Give me the number and title.
+187,7,20,0.35,"On what day, month, and year was Michaela Hübschle, a Namibian politician and former Deputy Minister for Prisons and Correctional Services, born?"
+188,19,20,0.95,Which companion can Josephine develop feelings for (other than the Inquisitor themselves) in Dragon Age: Inquisition (2014)?
+189,7,20,0.35,Who received the Farrer Medal in 2014?
+190,7,20,0.35,What is the name of the group exhibition that Helmut Lang participated in during 2017 in Dublin?
+191,9,20,0.45,Which year was the drug Metformin introduced as a medication in France?
+192,2,20,0.1,What is the name of Jupiter’s third-largest moon?
+193,12,20,0.6,On what date did President Kagame receive an honorary degree in Ethiopia?
+194,15,20,0.75,"On what day, month, and year was Canal+ Box Office launched?"
+195,16,20,0.8,"What year was the municipality of Boyacá, Boyacá, Colombia, founded?"
+196,17,20,0.85,"On what day, month, and year did Randy Johnston (model) die?"
+197,9,20,0.45,"On what day, month, and year did the 2nd ASEM Transport Ministers' Meeting begin?"
+198,9,20,0.45,"In what year did Claribel and Etta Cone acquire Henri Matisse's ""Blue Nude"" at the sale of John Quinn’s collection in Paris?"
+199,9,20,0.45,What year did Australian politician William Lawrence Morrison graduate from the University of Sydney?
+200,0,20,0.0,"What was the name of the high school that the 5th State President of South Africa, serving from 1979 until 1984, attended?"
+201,8,20,0.4,What is the name of the sole survivor of the Saha Airlines 2019 Boeing 707 crash?
+202,17,20,0.85,"Specify the exact day, month, and year Capcom reported that its servers were affected by ransomware, scrambling its data, and the threat actors, the Ragnar Locker hacker group, had allegedly stolen 1TB of sensitive corporate data and were blackmailing Capcom to pay them to remove the ransomware."
+203,2,20,0.1,In which specific issue did Black Condor II perish?
+204,10,20,0.5,In which season and episode did Joe Friday kill a burglar who was stealing from a coin box in the TV series Dragnet 1967?
+205,20,20,1.0,"In what year was Fazal Ilahi Chaudhry, former president of Pakistan, elected as the Speaker of the National Assembly?"
+206,20,20,1.0,How many maxi challenges did Sharon Needles win in Season 4 of RPDR?
+207,2,20,0.1,"Before becoming the 37th president of the United States, on which date, month, and year did Richard Nixon retire from the U.S. Naval Reserve?"
+208,8,20,0.4,"On what day, month, and year was the first unplanned flight of the General Dynamics F-16 Fighting Falcon?"
+209,17,20,0.85,"What month, day, and year did Phase 2 of Kunming Metro's Line 6 open?"
+210,11,20,0.55,"On what day, month, and year was Cléo Hamon, a French pair skater, born?"
+211,3,20,0.15,"What type of eclipse occurred on August 28, 1802, at 51.3°N, 105.7°E?"
+212,2,20,0.1,Which TV station did Belva Davis make her debut on?
+213,20,20,1.0,"What are the four keywords of the paper ""New Avenues and Challenges in Semantic Map Research""?"
+214,14,20,0.7,"What day, month, and year was Sergio Garavini, an Italian politician, writer, and trade unionist, born?"
+215,7,20,0.35,"On which day, month, and year was Dolmar-Salzbrücke formed as a Verwaltungsgemeinschaft?"
+216,15,20,0.75,"After the War of 1812, Edward William McBride (1791-1834) worked as what for the king's printer, John Cameron, on the York Gazette until April 1815?"
+217,20,20,1.0,"In June 1637, Thomas Ballard of Wandsworth accused Richard Kestian of publicly calling him a liar at which man's house in Putney in front of justices of the peace?"
+218,10,20,0.5,"What day, month, and year did Emperor Xizong of Jin become the emperor of the Jin dynasty?"
+219,6,20,0.3,"On what date (day/month/year) was Henry Charles Howard, 13th Duke of Norfolk, elected to the House of Commons for Horsham?"
+220,20,20,1.0,"In which year did the Royal Society of Arts launch the Adelphi Charter, aimed at creating an international policy statement to frame how governments should make balanced intellectual property law?"
+221,20,20,1.0,"Who was the referee in the rugby match between Georgia and Portugal that was part of the 2022 Rugby Europe Championship on February 6, 2022?"
+222,4,20,0.2,"As of March 2016, how many companies and institutions were developing vaccines against Zika, and how long did they state a vaccine is unlikely to be widely available?"
+223,20,20,1.0,What prize did Jun Takahashi win in 1997?
+224,20,20,1.0,What's the name of Mob's brother's Spanish VA in Mob Psycho 100?
+225,20,20,1.0,"Between what years did Ashraf Abbasi, the first Deputy Speaker of the National Assembly of Pakistan, remain a member of the West Pakistan Assembly?"
+226,20,20,1.0,"In which Community episode is Evil Abed's first appearance? Please give the season, episode number, and title."
+227,15,20,0.75,What were the population counts for the two municipalities of Mitrovica according to the 2011 census?
+228,20,20,1.0,"For how many episodes did Gabrielle Fitzpatrick star in ""Roar""?"
+229,19,20,0.95,"In the 2022 research paper titled ""Analyzing EEG Data with Machine and Deep Learning: A Benchmark"" by Danilo Avola et al., what are the four machine learning models that were used?"
+230,20,20,1.0,Who is the god with the Hawaiian name Kamaʻehuakanaloa?
+231,6,20,0.3,During which years did William Butts Ittner serve as the president of the Architectural League of America?
+232,20,20,1.0,In what building was the meeting that founded the Fédération Internationale d'Escrime held?
+233,14,20,0.7,In which year was *Racosperma drummondii* transferred back to the genus *Acacia*?
+234,5,20,0.25,What is the distance (in km) between the city of Udhampur and the Krimchi Temples in Jammu?
+235,11,20,0.55,"What was the song for the lip sync in Episode 5, Season 1 of RPDR?"
+236,20,20,1.0,What was the name of the minor planet discovered by the Soviet astronomer in the name of Pyotr Kapitsa in 1982?
+237,10,20,0.5,What year did Elizabeth Esteve-Coll become the first female director of the University of Surrey Library?
+238,20,20,1.0,Who was awarded the Rumelhart Prize in 2011?
+239,19,20,0.95,"Which peninsular plateau of India extends 900 km, with many peaks rising above 1,000 m?"
+240,7,20,0.35,In which year did Homa Shaibany (an Iranian surgeon) receive a scholarship to study medicine at London University?
+241,11,20,0.55,"In the 2009 US Billboard 200 year-end chart, what position did Miranda Lambert's album ""Revolution"" place?"
+242,16,20,0.8,"On which day, month, and year did the Bell UH-1H Iroquois helicopter have its first flight?"
+243,20,20,1.0,"In TWD Season 11, Episode 10, we learn that Connie got whose uncle kicked out of Congress before the apocalypse?"
+244,19,20,0.95,Who was awarded the Rumelhart Prize in 2014?
+245,17,20,0.85,"Who sketched the ""Taddei Tondo"" following its arrival at the Royal Academy and published a letter in the Athenaeum of 3 July 1830 praising how it was lit?"
+246,14,20,0.7,What was the name of the first elephant born in Valencia Bioparc?
+247,17,20,0.85,"What year was the municipality of Carolina del Príncipe, Antioquia, Colombia, founded?"
+248,20,20,1.0,Who did the musical composition for the play Helen as presented in the 2022 Athens Epidaurus Festival?
+249,6,20,0.3,"What month, day, and year was Ancy-Dornot established?"
+250,13,20,0.65,"On what day, month, and year did Frank Schreider, an American explorer, die?"
+251,19,20,0.95,What was the nationality of the scientists who used lasers to measure Usain Bolt’s performance in the different stages of a 100-meter race held in September 2011?
+252,8,20,0.4,"In which year was the town of Babanango, in the KwaZulu-Natal province of South Africa, founded?"
+253,6,20,0.3,In how many games did Matija Radović appear for the Hofstra Pride during the 2017-18 season?
+254,6,20,0.3,In what year was the Miami-Dade County C-Pass replaced with the SunPass?
+255,10,20,0.5,In what year was Professor Ascher Herman Shapiro awarded the Benjamin Garver Lamme Award by the American Society for Engineering Education?
+256,13,20,0.65,Julie Mehretu was awarded the Barnett and Annalee Newman Award for the first time in what year?
+257,14,20,0.7,What is the name (first and last) of the 11th President of the University of Northern Iowa?
+258,20,20,1.0,Name the mission director of the Rohini Satellite 1 (RS-1) satellite launch in 1980.
+259,6,20,0.3,"What month, day, and year was House Resolution 7004, ""Addressing the Governor's unacceptable actions in matters related to the appraiser certification program,"" introduced against Governor Kristi Noem?"
+260,20,20,1.0,Who won the gold medal in men's foil at the first European Fencing Championships?
+261,10,20,0.5,"As of the 2020 Census, what was the population of Wheatland, Iowa?"
+262,20,20,1.0,In which town was the South African 80s child pop star Ricardo Groenewald born?
+263,12,20,0.6,On what date (day/month/year) was Makhdum Khusro Bakhtyar (Pakistani politician) inducted into the Federal Cabinet of Prime Minister Shaukat Aziz?
+264,20,20,1.0,Who did Mike Bickle endorse in the 2016 presidential race?
+265,20,20,1.0,In which year was Srinagar declared a UNESCO Creative City?
+266,12,20,0.6,What was Conrad Schintz's dog's full name on Dimension 20's Mentopolis?
+267,20,20,1.0,Who else did Jessica Hahn accuse of rape besides Jim Bakker?
+268,8,20,0.4,"Which bridge in Srinagar, Kashmir, is also known as Alamgir Bridge?"
+269,19,20,0.95,"In the video game Dark Souls 1 for the PlayStation 3, which starting class has 11 vitality, 13 strength, and starts at soul level 4?"
+270,20,20,1.0,"Who plays Emmanuel Adamu in Season 2 of ""The Bear""?"
+271,13,20,0.65,"What university was awarded the ""Visitor's Award"" for ""Best University"" in 2017 by the President of India?"
+272,15,20,0.75,"What is the surname of the individual who won the Faraday Lectureship Prize, previously known simply as the Faraday Lectureship, in 1914?"
+273,15,20,0.75,Which scientist received the Roebling Medal the year after Max Hutchinson Hey received his?
+274,13,20,0.65,In which two years did Rugged Lark win the AQHA World Show Superhorse title?
+275,13,20,0.65,How many of his early oil portraits did English sculptor Robert Adams exhibit in the Northampton Public Library in April 1946?
+276,12,20,0.6,In which city was the first International Association for Engineering Geology and the Environment congress held?
+277,20,20,1.0,What was the 2021 Word of the Year according to the American Dialect Society?
+278,18,20,0.9,"New Yorker Edward A. Tuttle's patent application was granted on October 11, 1881, for what kind of machine?"
+279,8,20,0.4,What is the specified maximum speed in kilometers per hour of the Grumman F4F-3 Wildcat (1937) plane?
+280,20,20,1.0,What is the name of the seminal film that Lygia Pape made in 1975?
+281,20,20,1.0,"In Moesha, who played Theresa in Season 5?"
+282,20,20,1.0,"According to the 2021 World Bank data, which country has the largest renewable freshwater resources per capita?"
+283,2,20,0.1,"What year did Giulio Carlo Argan, the Italian art historian, publish a manual of art for high schools?"
+284,6,20,0.3,"After Bessie Smith's car accident, which arm was amputated?"
+285,15,20,0.75,"On which day and month was the victim of the 2013 Mumbai gang rape, also known as the Shakti Mills gang rape case, discharged from the hospital after the incident?"
+286,20,20,1.0,What are the names of the three notable archaeological sites where Igbo-Ukwu art was discovered?
+287,12,20,0.6,Which year did Herbert Gintis receive his master's degree?
+288,9,20,0.45,"In Episode 7, Season 2 of the American version of ""The Circle,"" who leaves the players a message on how to play the game Glammequins?"
+289,18,20,0.9,In what year was Oliviero Diliberto first elected as an MP for the Communist Refoundation Party?
+290,1,20,0.05,Which two instruments was John Cage's experimental piece *Two^5* written for?
+291,20,20,1.0,"As a teen, what job sparked Shonda Rhimes' interest in hospital environments?"
+292,5,20,0.25,In which year did Karl Polanyi become a founding member of the National Citizens' Radical Party?
+293,7,20,0.35,"How many balls did Dwayne Bravo play in the Indian Premier League 2019 final match between CSK and MI on May 12, 2019?"
+294,20,20,1.0,"Marcia Bartusiak traces the term ""black hole"" to which physicist (first name, middle initial, and surname), who reportedly compared the phenomenon in the early 1960s to the Black Hole of Calcutta, a notorious prison where people entered but never left alive?"
+295,20,20,1.0,From which university did David Hibbett receive his Bachelor of Arts degree?
+296,20,20,1.0,Which one of the 1990 Fly Girls from the series In Living Color stayed for five seasons?
+297,20,20,1.0,"What is the title of Series 1, Episode 17 of *Space: 1999*?"
+298,16,20,0.8,Which specific ocean was the asteroid 224 Oceana named after?
+299,12,20,0.6,In which year was Akhnoor Fort (in Jammu City of Jammu and Kashmir) declared a national monument?
+300,11,20,0.55,Which year was the non-profit organization Prayas Nepal established?
+301,10,20,0.5,In what district was the English songwriter Robert Patrick Weston born?
+302,9,20,0.45,"In what month and year did the Merce Cunningham Dance Company launch its ""Legacy Tour""?"
+303,20,20,1.0,Who published the first scientific description of the Asiatic lion in 1826?
+304,15,20,0.75,In what year did Peter Norvig and Stuart Russell win the AAAI/EAAI Outstanding Educator Award?
+305,6,20,0.3,What is the topographic isolation of Pentagon Mountain in Montana in kilometers?
+306,20,20,1.0,"In 2015, in what exhibition was Henry Ossawa Tanner's work included?"
+307,6,20,0.3,What coach was Mike Young an assistant to at Radford University?
+308,9,20,0.45,Where was Juvénal Habyarimana's body identified within?
+309,18,20,0.9,"What language is represented in Figure 4 of the paper ""Identifying Semantic Role Clusters and Alignment Types via Microrole Coexpression Tendencies""?"
+310,0,20,0.0,Which scientist received the American Chemical Society Award in Pure Chemistry in 1933?
+311,20,20,1.0,What is the title of the song (English version) for which Isadora Duncan composed the Varshavianka dance routine?
+312,20,20,1.0,Which building in the Republic of Niger won the 1986 Aga Khan Award for Architecture?
+313,20,20,1.0,What is the name of the entomologist who described the species Acanthops bidens in 1922?
+314,16,20,0.8,From what school did Phyllida Barlow graduate in 1966?
+315,20,20,1.0,"The Dante-Alighieri monument, located on Allée des Poètes along Rue D'Auteuil, was created by L'atelier Attitude and inspired by the work of what Italian-born sculptor?"
+316,20,20,1.0,In which Ukrainian city was male impersonator Pepi Litman born?
+317,20,20,1.0,What is the full title of Zanele Muholi's first publication?
+318,20,20,1.0,"Who was the father of the Russian stage actress and singer ""Baroness Olga Vadimovna von Root?"""
+319,8,20,0.4,"On which day, month, and year did the signing ceremony between the Colombian government and the ELN occur, leading to a six-month-long ceasefire between the two parties?"
+320,10,20,0.5,In what major painting exhibition did artist J.C. Leyendecker earn a spot in 1897?
+321,20,20,1.0,Who won the Godman-Salvin Medal in 2010?
+322,7,20,0.35,How many years was the attraction Horizons at EPCOT sponsored by General Electric?
+323,20,20,1.0,"How much money in US dollars did Howard Schultz donate to Barack Obama's campaign on October 24, 2008?"
+324,20,20,1.0,What item was found in a damaged wooden coffin in July 2018 by Ramadan Badry Hussein?
+325,17,20,0.85,"What were the month and year when scientists reported that bacteria from Earth, particularly Deinococcus radiodurans bacteria, which is highly resistant to environmental hazards, were found to survive for three years in outer space?"
+326,11,20,0.55,"From what year to what year was Mary Ann Willson, an American folk artist, active?"
+327,19,20,0.95,"Between what dates was the Stanford University exhibition titled ""Eamon Ore-Giron: Non Plus Ultra"" on view? Please give me the full dates (month, day, and year)."
+328,11,20,0.55,What is the molar heat capacity of selenium at STP in joules per kelvin per mole?
+329,9,20,0.45,Who designed Buenos Aires's Palais de Glace?
+330,20,20,1.0,"Who was Japan's Prime Minister after Ichirō Hatoyama left office on December 23, 1956?"
+331,12,20,0.6,How many silver medals did Kristin Otto win at the 1986 World Championships in Madrid?
+332,10,20,0.5,"What was the name of the man who served as Reeve of North Red Deer, Alberta, between 1924 and 1925?"
+333,20,20,1.0,Who won the Eddington Medal in 1993?
+334,20,20,1.0,"What are the season number, episode number, and title of the ""Vikings"" episode in which Floki says, ""I build boats, Ragnar. You're the navigator""?"
+335,20,20,1.0,"Which architect was tasked with finishing the chapel in the newly built Papal apartment when its construction remained incomplete after Pope Paul IV moved in, in October 1556?"
+336,20,20,1.0,"Which famous drummer opened a Wahoo's Fish Taco restaurant in Norco, California, in 2004?"
+337,2,20,0.1,"On what day, month, and year did Chief Gani Fawehinmi win the ‘Bruno Kreisky’ award from the Government of Austria?"
+338,14,20,0.7,"On what month, day, and year did Google run its first live-action video doodle?"
+339,8,20,0.4,"What day, month, and year was John Philip Bughaw born?"
+340,13,20,0.65,What was the occupation of the runner-up from Season 2 of The Bachelor?
+341,9,20,0.45,"What was the age gap between George Frederic Watts and his first wife, Ellen Terry?"
+342,20,20,1.0,"Who composed Nexhmije Pagarusha's song ""Baresha""?"
+343,14,20,0.7,What month and year did the Large Hadron Collider reopen after it closed for maintenance and further upgrades at the end of 2018?
+344,20,20,1.0,In which series did Dolores Fonzi make her first television appearance?
+345,19,20,0.95,"What was the name of the indoor scrambler ride themed around the Battle of Hastings that was an opening day attraction when Busch Gardens, The Old Country in Williamsburg, Virginia, first opened in 1975?"
+346,2,20,0.1,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?"
+347,4,20,0.2,"In which month and year did Apollo 14 pilot Edgar Mitchell and Apollo 17 geologist Harrison Schmitt, among other noted Mars exploration advocates, publish an anthology of Mars-to-Stay architectures titled ""A One Way Mission to Mars: Colonizing the Red Planet""?"
+348,3,20,0.15,"How many fouls did Barcelona commit in the Champions League Final match between Barcelona and Arsenal on May 18, 2006?"
+349,18,20,0.9,What was the name of the second runner-up of Miss USA 1976?
+350,20,20,1.0,Who won the Paris Kanellakis Theory and Practice Award in 2000?
+351,20,20,1.0,What was the Word of the Decade (2000–2009) according to the American Dialect Society?
+352,20,20,1.0,In which year was Neelam Sanjiva Reddy elected to the Lok Sabha from Hindupur?
+353,20,20,1.0,What day did India land its first spacecraft on the moon?
+354,3,20,0.15,"What day, month, and year was the EverQuest II original soundtrack officially released?"
+355,20,20,1.0,"In what year was the Chinese survey conducted that obtained the figure of 29,029.24 feet (8,848.11 meters) for Mount Everest's height?"
+356,6,20,0.3,In what year was the talking head of Madame Leota updated to float around the Séance Room at Disneyland?
+357,10,20,0.5,In which year did Augustus Radcliffe Grote describe Lithophane viridipallens?
+358,8,20,0.4,"For how many ducats did Giovanni and Alessandro Moscheroni buy Michelangelo's ""Madonna of Bruges"" sculpture in 1504?"
+359,0,20,0.0,Into which Hall of Fame was Zippo Pine Bar inducted in 1992?
+360,20,20,1.0,What was the original scientific name given to *Calytrix acutifolia* by John Lindley in 1839?
+361,10,20,0.5,"On what date, month, and year did the Indian politician and former Member of Parliament Surajbhan Singh murder Rami Singh, a resident of Mathurpur Village?"
+362,9,20,0.45,What year did Michael John Creutz join the High Energy Theory Group at Brookhaven National Laboratory?
+363,20,20,1.0,Who choreographed Issey Miyake's produced “Aomori University Men’s Rhythmic Gymnastics Team” performance?
+364,9,20,0.45,"In which month and year did ""Flying"" magazine publish ""Battling the Big Lie: John King's Crusade to Change Aviation's Culture""?"
+365,1,20,0.05,"What year was ""Discussion sur l’évolution de l’univers"" by Georges Lemaitre published?"
+366,20,20,1.0,"In the case of Arthur J. Lomax v. Christina Ortiz-Marquez that was argued in the Supreme Court of the United States, what was the name of the lead attorney representing the petitioner?"
+367,6,20,0.3,In which month and year was Firozabad district first established from Agra district in India?
+368,20,20,1.0,"What is the full name of the younger daughter of Mehbooba Mufti, a politician from Kashmir?"
+369,7,20,0.35,"What day, month, and year was James Young (Missouri politician) born?"
+370,3,20,0.15,In what year was Rosario Crocetta appointed Councillor for Culture in the City Council of Gela with the Federation of the Greens?
+371,20,20,1.0,"What was the first and last name of the first female who won all four major performing arts awards: Emmy, Grammy, Oscar, and Tony (EGOT)?"
+372,10,20,0.5,"On what day, month, and year did the New Zealand artist George Johnson die?"
+373,16,20,0.8,Who is known to be the longest-serving premier in the history of the USSR?
+374,8,20,0.4,In what year did the Whitney Museum of American Art devote an entire floor to Julie Mehretu for the first time?
+375,10,20,0.5,"What day, month, and year was Jackson Asiku, the Ugandan-Australian amateur flyweight and professional feather/super featherweight boxer, born?"
+376,20,20,1.0,Who was the first woman appointed Minister of Justice in Italian history?
+377,18,20,0.9,Who was Ghana's Minister of Information at the time of the Kulungugu bomb attack?
+378,1,20,0.05,"On what day, month, and year did the National Institute of Technology Srinagar (NIT Srinagar) become an Institute of National Importance under the NIT Bill passed by the Parliament of India?"
+379,20,20,1.0,"What queen from RPDR is known for the quote ""Go back to Party City where you belong?"""
+380,11,20,0.55,"What was the budget request, in billion US dollars, made by NASA in 2018?"
+381,20,20,1.0,"According to the United States Census Bureau, what is the total area of Weston, Ohio, in square miles?"
+382,11,20,0.55,"What year was the municipality of Támesis, Antioquia, Colombia, founded?"
+383,9,20,0.45,What year was Türksat 2A decommissioned?
+384,17,20,0.85,"Who was the 3rd umpire in the Indian Premier League 2019 final match between CSK and MI on May 12, 2019?"
+385,18,20,0.9,Which digits of the forefeet are vestigial and tiny on the Isoodon obesulus?
+386,12,20,0.6,"In which year did Masatoshi Gündüz Ikeda marry Emel Ardor, the Turkish research assistant whom he had met in Hamburg?"
+387,11,20,0.55,In what year did William Randolph Taylor receive the Gilbert Morgan Smith Medal?
+388,0,20,0.0,Which villain was responsible for the death of the original Human Bomb?
+389,20,20,1.0,"Name the person who was appointed Vice-Chancellor of Indira Gandhi National Open University, New Delhi, in 1998."
+390,10,20,0.5,"On which day, month, and year did Sajood Sailani (a Kashmiri painter) die?"
+391,11,20,0.55,What were the names of the two commanders sent by Mughal Emperor Aurangzeb to Sadabad Cantonment in order to suppress the rebellion in Tilpat in 1669?
+392,5,20,0.25,What was Croatia's ranking in the 2022 Corruption Perceptions Index?
+393,16,20,0.8,Which team won the Coppa Italia Serie C in the 1981-82 season?
+394,20,20,1.0,"What two football teams were mentioned in the libel case against ""The Saturday Evening Post"" in 1963?"
+395,0,20,0.0,Which German surgeon is often called the father of German surgery?
+396,20,20,1.0,"Which city in Nepal is known as the ""City of Nine Hills?"""
+397,14,20,0.7,What is the peak brightness of the Asus ROG Phone 5s Pro in nits?
+398,20,20,1.0,"After being expelled from BSP due to alleged anti-party activities, the Indian politician Kuldeep Singh Sengar joined the Samajwadi Party and won a seat from which constituency in 2007?"
+399,20,20,1.0,Who received an honorable mention at the 1999 Frank and Brennie Morgan Prize for Outstanding Research in Mathematics by an Undergraduate Student?
+400,5,20,0.25,"What month, day, and year did Kunming Metro Line 5 start running?"
+401,20,20,1.0,What was Janice Burgess hired as when she worked at Nick Jr.?
+402,20,20,1.0,"To accommodate the mourners, where was Bessie Smith's body moved to?"
+403,5,20,0.25,"As of the latest official population estimate in 2015 for the town of Szentes in southeastern Hungary, what is the population density in square kilometers?"
+404,20,20,1.0,"In November 2008, which organization ranked Andrew Tate the seventh-best light heavyweight kickboxer in the United Kingdom?"
+405,10,20,0.5,"How many people were injured in the Srinagar bombing on March 6, 2022?"
+406,10,20,0.5,"What was the total number of locations surveyed in all oceans for the study published in 2014 called ""Plastic Pollution in the World's Oceans: More than 5 Trillion Plastic Pieces Weighing Over 250,000 Tons Afloat at Sea"" by Marcus Eriksen, Laurent C. M. Lebreton, Henry S. Carson, Martin Thiel, Charles J. Moore, Jose C. Borerro, Francois Galgani, Peter G. Ryan, and Julia Reisser?"
+407,11,20,0.55,In what year was Benoni Stinson ordained to the ministry in Kentucky?
+408,20,20,1.0,Which amateur astronomer was 162 Laurentia named after?
+409,9,20,0.45,"On what day, month, and year was Joeri Verlinden born?"
+410,20,20,1.0,"To whom does the garment held by one of the angels in ""The Baptism of Christ"" by Andrea del Verrocchio and Leonardo da Vinci belong?"
+411,20,20,1.0,"Who founded the municipality of La Uvita, Boyacá, Colombia?"
+412,9,20,0.45,"What day, month, and year was Kris Cuppens born?"
+413,14,20,0.7,"Which award and in which category did the animated series ""Avatar: The Last Airbender"" win in 2006?"
+414,20,20,1.0,Off of what coast of Morrowind does the DLC Dragonborn take place?
+415,18,20,0.9,"What was the tenth-ranked song on the 2021 Rolling Stone's ""The 500 Greatest Songs of All Time"" list?"
+416,6,20,0.3,"How many dollars was the Tomball High School bond referendum in Harris County, Texas, in 2000?"
+417,9,20,0.45,Who was the lead programmer of Project Firebreak who helped create CYAN in Horizon Zero Dawn: The Frozen Wilds?
+418,20,20,1.0,What is the name of Zanele Muholi's first solo exhibition?
+419,10,20,0.5,"What day, month, and year did Masaki Tsuji win a Special Award in the 13th Animation Kobe for his writing work?"
+420,7,20,0.35,In which month and year did the Washington Post (an American daily newspaper) hire Rana Ayyub (an Indian journalist) as its contributing writer to the Global Opinions section?
+421,8,20,0.4,"What year did chef Jo Seagar's cooking school, café, and kitchenware store ""Seagars at Oxford"" close?"
+422,20,20,1.0,How many times in the same episode did Phoebe Buffay impersonate Estelle after she died?
+423,9,20,0.45,In what year was the praying mantis species Eremiaphila bifasciata described by Chopard?
+424,12,20,0.6,In which month and year was Service Pack 3 for Windows Fundamentals for Legacy PCs released?
+425,20,20,1.0,What is the resolution of the Cat B15 Q in pixels?
+426,1,20,0.05,Which was the second largest republic in the Soviet Union?
+427,20,20,1.0,What is the wingspan of Eugnosta misella in millimeters?
+428,6,20,0.3,"In the 2012 research paper titled ""Multiplication of EEG Samples through Replicating, Biasing, and Overlapping"" by Adham Atyabi et al., between what frequencies was the EEG dataset bandpass filtered, in hertz (Hz)?"
+429,7,20,0.35,In what year was American music producer George Avakian appointed as head of the international department at Columbia Records?
+430,20,20,1.0,Who was the first Western artist whose biography was published while he was alive?
+431,13,20,0.65,"Le Chatelier's thermoelectric pyrometer, as discussed in the 1900 report ""Clays of New York, Their Properties and Uses,"" was considered accurate within how many degrees Fahrenheit?"
+432,14,20,0.7,How many times did Joe Powell (stunt performer) get married? What are the names of his wives?
+433,12,20,0.6,"What day, month, and year was Ludovico Corrao, an Italian Independent Left politician and lawyer, born?"
+434,2,20,0.1,What profession did the father of Colombian mathematician and politician Sergio Fajardo Valderrama have?
+435,10,20,0.5,"During which years did Jean Galloway Bissell, the U.S. Circuit Judge, work in private legal practice in Greenville?"
+436,18,20,0.9,"What were the month and year when Google's software engineer Gary Kačmarčík wrote that ChromeOS would access remote applications through a technology unofficially called ""Chromoting""?"
+437,8,20,0.4,What is the surname of the winner of the Hickinbottom Award in 2012?
+438,20,20,1.0,"What was the name of the Lieutenant Commander of UC-67 during the period from July 12 to August 2, 1917?"
+439,10,20,0.5,"The 1972 Canadian federal budget was first presented on what day, month, and year?"
+440,16,20,0.8,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?
+441,2,20,0.1,What compilation did Machine Girl release in 2015?
+442,4,20,0.2,Who did Buzz Thomas defeat in the 2006 election for the Michigan State Senate - 4th District?
+443,19,20,0.95,What is Daryl Dixon's blood type on The Walking Dead (TV series)?
+444,8,20,0.4,In which year did Edward Meyrick first describe Cydalima mysteris?
+445,4,20,0.2,"On April 1, 1952, at which university did Hidegorô Nakano become a professor?"
+446,17,20,0.85,"According to Hinduism, which planet is associated with Yamraj?"
+447,12,20,0.6,What years was Antonio de Padua María Severino López de Santa Anna y Pérez de Lebrón vice president?
+448,15,20,0.75,"On what day, month, and year was Jumbo Circus started in India?"
+449,11,20,0.55,"In 1993, Vaughan Jones was elected to which academy?"
+450,20,20,1.0,"Who was the production manager of ThunderCats, the science-fantasy animated television series that was released in 1985?"
+451,20,20,1.0,"Which newspaper did György Lukács write, ""The possession of the power of the state is also a moment for the destruction of the oppressing classes. A moment we have to use""?"
+452,11,20,0.55,How many years were Dr. Tony Evans and Lois Evans married?
+453,20,20,1.0,Who were Antonio Negri's two daughters?
+454,19,20,0.95,Who drew a map of 64 stars of the Pleiades from his observations in 1779 and then published it in 1786?
+455,6,20,0.3,"Who did Alfred Georg Hubertus Fischer write the paper ""Orbital Forcing and Sedimentary Sequences"" with?"
+456,12,20,0.6,Which Google Sheets function is specifically designed to convert a Unix epoch timestamp to a regular datetime in the UTC timezone?
+457,20,20,1.0,Which engineer received the Worcester Reed Warner Medal in 1951?
+458,16,20,0.8,"What day, month, and year was the ""Playlist: The Very Best of Heather Headley"" released?"
+459,20,20,1.0,Who was the recipient of the ISCB Accomplishment by a Senior Scientist Award in 2018?
+460,14,20,0.7,"What are the first, middle, and last names of the spouse of Silas A. Holcomb, the ninth Governor of Nebraska?"
+461,6,20,0.3,What is the height of Vickerman Hill in New York in feet?
+462,12,20,0.6,Who did Latrice Royale lip-sync against on Episode 9 of Season 4 of RPDR?
+463,20,20,1.0,What were the month and year when the long-stalled trade agreement with South Korea came into effect in the U.S. Congress?
+464,15,20,0.75,"What day, month, and year was the Pradhan Mantri TB Mukt Bharat Abhiyaan Scheme launched in India?"
+465,20,20,1.0,Who is known as the first rock star of the Middle East?
+466,11,20,0.55,"What was the total area in square kilometers of Patiala and East Punjab States Union (PEPSU), a state of India uniting eight princely states between 1948 and 1956?"
+467,13,20,0.65,Who was the 8th Prime Minister of Nepal?
+468,5,20,0.25,"What is the fifth track on Alec Benjamin's album, ""(Un)Commentary""?"
+469,0,20,0.0,Who was the recipient of the ISCB Accomplishment by a Senior Scientist Award in 2003?
+470,20,20,1.0,"In which month and year was Hakyung Lee, the mother of the children whose bodies were found in a suitcase in New Zealand, arrested in South Korea?"
+471,20,20,1.0,The superfamily Nematocarcinoidea is part of what infraorder?
+472,20,20,1.0,In which patch was the classic version of the shaman class ability Totemic Focus removed in World of Warcraft?
+473,20,20,1.0,"What was the first season in which the number of houseguests for the American version of ""Big Brother"" increased?"
+474,20,20,1.0,"In which street did Martin Gardner live with his family in Hastings-on-Hudson, New York, before moving to Hendersonville in 1979?"
+475,20,20,1.0,"What's the first and last name of the linguist who wrote the paper ""Pre- and postnominal onymic genitives in (Early) New High German: A multifactorial analysis""?"
+476,20,20,1.0,"How many shots did Inter attempt on target in the Champions League Final match between Bayern and Inter on May 23, 2010?"
+477,19,20,0.95,What are the names of the two mathematicians who received the Salem Prize in 1988?
+478,20,20,1.0,"What is the name and surname of the first African American woman to serve as a Portland City Commissioner in Oregon, U.S.?"
+479,20,20,1.0,What is the name of the university in Nepal that was established in 2016 A.D. and is located in Lalitpur?
+480,0,20,0.0,On the banks of which river in Venezuela was the mission where botanist Pehr Löfling spent his final hours?
+481,12,20,0.6,In which year was Dina Nath Walli (an Indian watercolor artist and poet from Srinagar city) born?
+482,12,20,0.6,"Specify the day, month, and year in which Activision Blizzard announced the upcoming establishment of a new esports division."
+483,12,20,0.6,"As of 2011, what was the male population of Chitwan District?"
+484,13,20,0.65,Who received the Oskar Kokoschka Prize in 1985?
+485,9,20,0.45,"Despite the Warden of the Kingston Penitentiary claiming the treatments were humane, according to the 1856 report, how many bed deprivations with concurrent bread and water diets were given that year?"
+486,20,20,1.0,Which was the first Indian album to have more than 1 billion streams on Spotify?
+487,20,20,1.0,What was the name of the choir that performed at the 2019 Cape Town International Jazz Festival?
+488,10,20,0.5,In what year did Tom Limoncelli and Christine Hogan win the LISA Outstanding Achievement Award from USENIX?
+489,20,20,1.0,"By whom was Rabab, a famous musical instrument, introduced in Kashmir?"
+490,11,20,0.55,In what year did the biochemist Mildred Cohn receive the Golden Plate Award from the American Academy of Achievement?
+491,6,20,0.3,"In which year, month, and day was the singer Beele born?"
+492,16,20,0.8,At what hospital did Communist politician Georgi Dimitrov die in 1949?
+493,20,20,1.0,Which is the largest saltwater lake in India?
+494,7,20,0.35,Which year did Adil Hussain and Kristen Jain get married?
+495,20,20,1.0,In what patch did the item Mechanical Glove change to only apply its damage buff to melee weapons instead of all weapon types in Terraria?
+496,12,20,0.6,How many years was Phyllida Barlow's career as a teacher?
+497,13,20,0.65,Black Gryph0n and Baasik collaborated on which fan-made song in 2021 about Hazbin Hotel's character Alastor?
+498,13,20,0.65,"In which year did Hossein Baharvand, an Iranian stem cell and developmental biologist, receive the Mustafa Prize?"
+499,19,20,0.95,"What song (title and artist) inspired Tuesday from the anime ""Carole & Tuesday"" (2019) to run away from home to pursue music?"
+500,20,20,1.0,"What is the name of the university where Ana Figueroa, a political activist and government official, studies and graduates from?"
+501,7,20,0.35,Who preceded Oscar Alende as governor of the Province of Buenos Aires?
+502,8,20,0.4,"What day, month, and year was the New Zealand actress Jennifer Kay Ludlam born?"
+503,9,20,0.45,"What is the Regional Transport Office (RTO) code for the Kolasib location in Mizoram, India?"
+504,7,20,0.35,What year did Jun Takahashi hold his first men's-only runway show?
+505,19,20,0.95,"Who are Myrtle Eagan's parents in the show ""Severance""?"
+506,13,20,0.65,What was the first name of the wife of the American chemist Ralph E. Oesper?
+507,20,20,1.0,"How many years was the Legacy of Walt Disney museum open at Disneyland, CA?"
+508,20,20,1.0,"Who did Rose Matafeo join in July 2020 on the comedy show Tiny Tour of Aotearoa, traveling across New Zealand?"
+509,0,20,0.0,What was Yoido Full Gospel Church's membership in 1968?
+510,12,20,0.6,"On what day, month, and year did engraver George Cooke die?"
+511,9,20,0.45,"What year was the municipality of San José de la Montaña, Antioquia, Colombia, founded?"
+512,20,20,1.0,Who was the Argentine-English-American mathematician and biochemist famous for her use of mathematical techniques to deduce protein structure?
+513,20,20,1.0,"Who won the 2015 Maine State Pumpkin and Squash Weigh-Off, held at the Cumberland Fair?"
+514,20,20,1.0,Who was the inaugural winner of the Riemann Prize in 2019?
+515,12,20,0.6,"What was the age range of the drivers whose EEG data was collected in the 2021 research paper titled ""EEG-Based Driving Fatigue Detection Using a Two-Level Learning Hierarchy Radial Basis Function"" by Ziwu Ren et al.?"
+516,7,20,0.35,Which medal in the 1932 Summer Olympics art competition did Frederick William MacMonnies receive?
+517,20,20,1.0,Who was the president of the University of Puerto Rico in 2003?
+518,20,20,1.0,Which Victoria and Albert Museum director described it as “a refuge for destitute collections”?
+519,17,20,0.85,"In the British drama series ""Happy Valley,"" who does Alec Secareanu play?"
+520,20,20,1.0,What university did Berlinda Tolbert major in theater at?
+521,20,20,1.0,What part of the body do the eggs of moon jellies lodge in?
+522,20,20,1.0,"Before the New 52, who murdered the supervillain Monsieur Mallah?"
+523,10,20,0.5,"How many acres of land did Oprah Winfrey purchase in Rolling Prairie, Indiana, as her weekend refuge in 1998?"
+524,20,20,1.0,"What were the day, month, and year when Meta services suffered their worst outage since 2008, bringing down Instagram, Facebook, and WhatsApp?"
+525,4,20,0.2,What President nominated Elliott Fitch Shepard as United States Attorney for the Southern District of New York?
+526,20,20,1.0,"What town in the Southwest region of Western Australia, located 212 kilometers south of Perth and midway between Bunbury and Busselt, was originally inhabited by the Wardandi Noongar people?"
+527,8,20,0.4,What's the secret identity of the third Doll Man?
+528,8,20,0.4,"On what date, month, and year was Jean Benoît Guillaume Robert Antoine Louis Marie Adolphe Marc d'Aviano named Lieutenant-Representative of the Grand Duchess?"
+529,6,20,0.3,"In what year did Eilenberg, in a joint paper with Chevalley, give an algebraic approach to the cohomology of Lie groups using the Lie algebra as the basic object?"
+530,8,20,0.4,How many million viewers of the inaugural season of Ultimate Kho Kho (UKK) were from India?
+531,20,20,1.0,What was the statement famously made by Thomas Edison during the first public demonstration of the incandescent light bulb at Menlo Park regarding the eventual cost of electricity?
+532,5,20,0.25,"What day, month, and year was Massimo Cacciari, an Italian philosopher and politician, born?"
+533,11,20,0.55,"On what month, day, and year did NASA announce the selection of its eighth group of astronaut candidates, which included the first women (six mission specialists)?"
+534,18,20,0.9,"Who was the deputy leader of the Italian team at the 63rd IMO (International Mathematical Olympiad), held in 2022?"
+535,7,20,0.35,At which hospital did cookbook author and celebrity chef Fatima Sydow pass away?
+536,0,20,0.0,"The Arvida Theatre, built in 1927 in Saguenay, Québec, was built according to the plans of which architect?"
+537,12,20,0.6,"What was the day, month, and year when Mario-Rafael Ionian, an Austrian former competitive figure skater, was born?"
+538,19,20,0.95,"As of 2018, what is the street name where the Design Museum of Chicago is located?"
+539,11,20,0.55,In which month and year did 175 crews serve rotations at the Mars Desert Research Station over a period of sixteen years?
+540,0,20,0.0,"On what date, month, and year was the Public Order Ordinance commenced in Hong Kong?"
+541,16,20,0.8,What was the title of Paola Massarenghi's spiritual madrigal printed in Arcangelo Gherardini's *Primo libro de madrigali a cinque voci* in 1585?
+542,17,20,0.85,"What year was the municipality of Guatapé, Antioquia, Colombia, founded?"
+543,20,20,1.0,What was the first name of Swiss painter Benjamin Samuel Bolomey's mother?
+544,17,20,0.85,What piece of art by Antonio da Correggio did Augustus III of Poland buy in 1746?
+545,11,20,0.55,"What was the name of the Yale Bright Star Catalogue's direct predecessor, published in 1908?"
+546,13,20,0.65,What was the title of chemist Mary Letitia Caldwell's Ph.D. thesis?
+547,20,20,1.0,"In the match between Sri Lanka and West Indies, Final at Colombo, Oct 07, 2012, who was the match referee?"
+548,20,20,1.0,"What item did Cornelia Parker dissolve to create ink for her work ""Pornographic Drawings (1997)""?"
+549,19,20,0.95,"On what day, month, and year did Max Wolf discover his first asteroid, 323 Brucia?"
+550,7,20,0.35,"What month, day, and year did Laura Toggs and her husband Peter Toganivalu, founders and global pastors of the youth ministry group Hillsong Young & Free, announce to the church that they were leaving Hillsong?"
+551,20,20,1.0,Who won the Heinz Hopf Prize in 2019?
+552,20,20,1.0,Which foreign merchant was issued the right to transact slaves on Spain's behalf and ordered regulations on trade with Cuba?
+553,6,20,0.3,"What day, month, and year was the first Sazae-san strip run by the Asahi Shimbun published?"
+554,12,20,0.6,"On what specific day, month, and year was Carrie Underwood's album ""Cry Pretty"" certified Platinum by the RIAA?"
+555,6,20,0.3,Jackie Ormes was the arts editor for the Monongahela High School yearbook during which academic year?
+556,20,20,1.0,Who did the International Photography Awards of 2020 give the Nature Photographer of the Year Award to?
+557,19,20,0.95,At which art institute did Cornelia Parker have her first solo museum exhibition?
+558,20,20,1.0,"In the game Terraria, what update added the set bonus to the Robe item when worn with the Magic Hat?"
+559,9,20,0.45,"What was the month and year Dudley Carleton, 1st Viscount Dorchester, was created Viscount Dorchester?"
+560,20,20,1.0,"Which YouTuber hosted the 12th Streamy Awards on December 4, 2022, at the Beverly Hilton in Los Angeles?"
+561,18,20,0.9,"What year was the municipality of Donmatías, Antioquia, Colombia, founded?"
+562,11,20,0.55,What is the ChemSpider ID of diazepam?
+563,8,20,0.4,What's the first NT version of Windows that wasn't branded as NT?
+564,7,20,0.35,"On which day, month, and year did Egypt play against Angola in Group A of the 1996 African Cup of Nations?"
+565,12,20,0.6,In which month and year did Naresh Trehan (an Indian cardiovascular and cardiothoracic surgeon) move to the USA and become a first-year resident at the Thomas Jefferson University Hospital in Philadelphia?
+566,20,20,1.0,Which fraternity did John Gilbert Layton become a part of while at McGill University?
+567,10,20,0.5,"When, where, and by whom was IFK founded?"
+568,20,20,1.0,"What month and year were the Opuke Thermal Pools & Spa opened in Methven, New Zealand?"
+569,4,20,0.2,In what month and year did Wangchuk start a project called the Ice Stupa?
+570,11,20,0.55,"How many minutes and seconds is the length of Sidhu Moosewala's song ""Death Route""?"
+571,7,20,0.35,"On what day, month, and year did the 2nd ASEM Environment Ministers' Meeting (ASEMEnvMM2) begin?"
+572,9,20,0.45,What was the date (day/month/year) of the professional rower Albert Hamm's (1860-1891) first professional race?
+573,15,20,0.75,"In what year did the biochemist Mildred Cohn publish her work titled ""A Study of Oxidative Phosphorylation with O-18 Labeled Inorganic Phosphate""?"
+574,5,20,0.25,Who was the lead sound for the Kirby Star Allies 2019 original soundtrack?
+575,11,20,0.55,What patch reduced the amount of damage taken in Berserk Stance from 10% to 5% in World of Warcraft?
+576,11,20,0.55,Who performed the theme song for the 1989 Leeds International Film Festival opener *Shirley Valentine*?
+577,17,20,0.85,"What year is Anselm Kiefer's ""The Second Sinful Fall of Parmenides (Der zweite Sündenfall des Parmenides)"" dated?"
+578,16,20,0.8,How heavy is my Ricoh GR III body only in grams?
+579,20,20,1.0,What were the original names of the first three ships in the Sea Organization associated with the Church of Scientology?
+580,8,20,0.4,"What were the month, day, and year of philosopher Edmund Burke's last day in office as Paymaster of the Forces?"
+581,10,20,0.5,On what year was the JK Tyre Rotax Max Karting Championship launched in India?
+582,11,20,0.55,Which two months did Pep Guardiola win the Manager of the Month award in the 2021-22 Premier League season?
+583,3,20,0.15,"What day, month, and year was Rosa Whitaker Day proclaimed by Rep. Charles Rangel?"
+584,20,20,1.0,"What is the first name of Squire Boone, Sr., and Sarah Morgan Boone's youngest daughter, born in 1746?"
+585,12,20,0.6,Who served as the music director of the London Sinfonietta from 1994 to 1998?
+586,7,20,0.35,How many votes did the Slovene Unified List get for the Chamber of Deputies in the 1963 Italian General Election?
+587,20,20,1.0,"In which city did the main characters of ""The Parkers"" live?"
+588,20,20,1.0,Which college in Srinagar was accredited as the College for Potential Excellence by the University Grants Commission (India) in April 2010?
+589,20,20,1.0,"From which date, month, and year to which date, month, and year did the Indian lawyer L. N. Sinha serve as Attorney General of India?"
+590,6,20,0.3,"What year was the municipality of Jenesano, Boyacá, Colombia, founded?"
+591,6,20,0.3,"How long, in minutes and seconds, is Beyoncé's album ""Dangerously in Love""?"
+592,8,20,0.4,"What day, month, and year did William II of Holland become King of Germany?"
+593,20,20,1.0,"What are the first name, middle name, and surname of the American politician who served in the California State Assembly from 1967 to 1976 and who died on February 6, 2007?"
+594,8,20,0.4,"What were the day, month, and year when Hum TV shut down its SD feed and shifted to HD in Pakistan?"
+595,20,20,1.0,"Which DropoutTV series is a spin-off of ""Game Changer"" inspired by its ""Noise Boys"" episodes?"
+596,13,20,0.65,"The Partial Solar Eclipse of January 1, 1805 was a part of which Saros series?"
+597,8,20,0.4,"In which month and year did Jose Maria Canlas Sison marry his wife, Julie de Lima, in a Catholic church?"
+598,20,20,1.0,Who received an honorable mention at the 1996 Frank and Brennie Morgan Prize for Outstanding Research in Mathematics by an Undergraduate Student?
+599,8,20,0.4,"Who described Indira Gandhi as the ""Iron Lady""?"
+600,7,20,0.35,Who was awarded the Darwin Medal in 1952?
+601,9,20,0.45,"On what day, month, and year was Javier Zanetti's first daughter born?"
+602,14,20,0.7,"On what day, month, and year was Shah Faesal (an Indian bureaucrat) appointed as the Assistant Commissioner, Revenue, of Pulwama district, Kashmir?"
+603,12,20,0.6,For what career did Eddie Marsan leave school at 16?
+604,20,20,1.0,Who wrote the paper 'Multidimensional Scaling and Other Techniques for Uncovering Universals'?
+605,20,20,1.0,"Who was the guest star who played Carter on S5 E9 of ""The Dukes of Hazzard""?"
+606,11,20,0.55,"In what year was Antonio Giolitti awarded the Cavaliere di Gran Croce, the highest honor bestowed by the President of the Italian Republic?"
+607,5,20,0.25,"What was Jeffrey Epstein's released bond in dollars on July 27, 2006, at the Palm Beach County jail?"
+608,0,20,0.0,"In Game 2 of the '04 ALCS, who singled to lead off the 8th inning?"
+609,8,20,0.4,"On what day, month, and year did the Rapid Action Battalion oversee the exhumation of the corpses of Sagar Sarowar and Meherun Runi for the purpose of a viscera test?"
+610,6,20,0.3,"The Persina Nature Park in Bulgaria was originally established on what day, month, and year?"
+611,14,20,0.7,In what year was Pipilotti Rist first awarded the 'St. Galler Kulturpreis der St. Gallischen Kulturstiftung'?
+612,12,20,0.6,"On what day, month, and year did Mira Sintra-Meleças railway station open for revenue service?"
+613,3,20,0.15,How old was Lillian Marie Bounds when her father passed away?
+614,20,20,1.0,Who was the recipient of the ISCB Accomplishment by a Senior Scientist Award in 2019?
+615,13,20,0.65,What is the surname of the individual who won the Marlow Award in 1983?
+616,14,20,0.7,"What day, month, and year was the municipality of Tipacoque, Boyacá, Colombia, created?"
+617,20,20,1.0,In which year of the Olympics did Grand Seiko become the Official Timer?
+618,11,20,0.55,What is the second-largest island in the world that is part of Indonesia?
+619,20,20,1.0,What is the surname of the individual who won the Polanyi Medal for outstanding contributions to the field of gas kinetics in 1982?
+620,20,20,1.0,How many gold medals in fencing did Hungary win during the 1964 Summer Olympics?
+621,19,20,0.95,At what university was Lois Griffiths appointed as an instructor in mathematics immediately following the award of her doctorate?
+622,4,20,0.2,"What year was the municipality of Santa Rosa de Osos, Antioquia, Colombia, founded?"
+623,20,20,1.0,"How many spin-offs of the journal ""Circulation"" did the American Heart Association launch in 2008?"
+624,12,20,0.6,"In Game 7 of the '04 ALCS, who did Pedro Martinez give up a leadoff double to?"
+625,18,20,0.9,"What year was the municipality of Chiscas, Boyacá, Colombia, founded?"
+626,10,20,0.5,Which country is the species Acanthops bidens native to?
+627,1,20,0.05,What were the month and year when Telegram reached 180 million monthly active users?
+628,0,20,0.0,What is the first and last name of the first American transgender person featured in the National Portrait Gallery?
+629,0,20,0.0,In which month and year was Satyanarayan Gangaram Pitroda (an Indian telecommunication engineer and entrepreneur) appointed as advisor to Indian Prime Minister Manmohan Singh on Public Information Infrastructure and Innovations with the rank of Cabinet Minister?
+630,19,20,0.95,"Who wrote the lyrics for the official anthem of the state of Hesse, Germany?"
+631,16,20,0.8,What does the band name Shai mean in Swahili?
+632,13,20,0.65,Which city is known as the Rice Bowl of Kashmir?
+633,20,20,1.0,Which president had a meeting with Kwame Nkrumah right before the Kulungugu bomb attack?
+634,1,20,0.05,What is the surname of the individual who won the Victor A. Prather Award in 1968?
+635,20,20,1.0,"What was the muse's name for the sketch ""Serena in the Boat of Apathy,"" purchased as part of the Oppé Collection with assistance from the National Lottery through the Heritage Lottery Fund in 1996?"
+636,0,20,0.0,"On March 22, 2011, who was the Pakistani leader of Jama'at-ud-Da'wah who issued a $2.2 million fatwā for anyone who killed Pastor Terry Jones?"
+637,8,20,0.4,"What years did Ana Figueroa represent Chile as ""Minister Plenipotentiary"" at the United Nations?"
+638,5,20,0.25,What was the first name of the Irish-born computer programmer Kathleen Rita McNulty Mauchly Antonelli's father?
+639,9,20,0.45,"On which day, month, and year was Sunil Das (an Indian expressionist painter) born?"
+640,20,20,1.0,Which radio station did Belva Davis work at as a disc jockey in 1964?
+641,16,20,0.8,"Cildo Meireles began working on ""Virtual Spaces"" during what year?"
+642,14,20,0.7,"On what day, month, and year was Henry Ernest Gascoyne Bulwer born?"
+643,10,20,0.5,In what year did Carlotta Gall start her career?
+644,15,20,0.75,"How many sons and daughters did former State President of South Africa, P.W. Botha, have with his wife Anna Elizabeth Rossouw?"
+645,20,20,1.0,"On what day, month, and year was Dr. Sanduk Ruit conferred with the National Order of Merit of Bhutan in Gold?"
+646,8,20,0.4,What were the names of the two streets at the intersection where the Sydenham Hospital in New York was originally located?
+647,8,20,0.4,"What was the first and last name of Margaret Bourchier, Countess of Bath's first child from her second marriage?"
+648,10,20,0.5,"What were the first and last names of Welsh journalist Wyre Davies' maternal grandfather, who captained *Harmanteh*?"
+649,14,20,0.7,Who won the Kalinga Prize for the Popularization of Science in 1969?
+650,1,20,0.05,What is the title of the painting Sir William Beechey (British portraitist) painted for the 1798 exhibition of the Royal Academy?
+651,16,20,0.8,Who won the Margaret Oakley Dayhoff Award in 2003?
+652,19,20,0.95,In what year was the District of Columbia Baptist Convention excommunicated due to its support of LGBTQ inclusion?
+653,20,20,1.0,"Name the Prime Minister who laid the foundation stone of the Government Medical College located in Srinagar, Kashmir, on 13 June 1957?"
+654,0,20,0.0,In what year was John Lennon's psychedelic Rolls-Royce shown at the Pacific National Exhibition?
+655,20,20,1.0,How many colors does the Zambian flag have?
+656,10,20,0.5,"In what year did Francesco ""Franco"" Giordano become a member of the Italian Communist Party?"
+657,12,20,0.6,In which episode of the anime Death Note is Mikami first introduced? Give me the number and title.
+658,15,20,0.75,"Other than being a choreographer for the TV series In Living Color, what other job did Rosie Perez do on the show?"
+659,19,20,0.95,"In which year were the two novel RNA viruses, distantly related to pestiviruses and coltiviruses, detected in the genomes of dead Manis javanica and Manis pentadactyla?"
+660,18,20,0.9,"Who was the 3rd CEO of Lumon Industries in the show ""Severance""?"
+661,0,20,0.0,In which town in New Zealand was actress Amanda Billing born and raised?
+662,5,20,0.25,What is the surname of the individual who won the Beilby Medal and Prize in 2009?
+663,2,20,0.1,"In which year was the municipality of Vegachí, Antioquia, Colombia, founded?"
+664,4,20,0.2,In which season and episode of Archer is Cheryl revealed to be a millionaire?
+665,0,20,0.0,"What is the weight of the Phosphorescent Pole weapon in Demon's Souls (2009) using the in-game units of weight, which are called ""units""?"
+666,20,20,1.0,"What number step is ""ubusuna jinja ni kiyu hokokuh"" in the Shinto funeral process?"
+667,20,20,1.0,What is Vergil's battle quote about bedtime when he stabs the player playing as Nero in Devil May Cry 5?
+668,6,20,0.3,"Which streamer won the ""Best Variety Streamer"" award at The Streamer Awards in 2022?"
+669,5,20,0.25,What year did the Evolution Festival introduce an entry charge?
+670,20,20,1.0,What is a bridge called in Kashmiri?
+671,4,20,0.2,"As of the 2020 census, what was the population of the city of Fort Oglethorpe, which is in the U.S. state of Georgia?"
+672,14,20,0.7,"In Season 15, Episode 1 of Law & Order: Special Victims Unit, on what New York island did William Lewis hide Olivia?"
+673,20,20,1.0,Which female chemist was awarded the Garvan–Olin Medal in 1952?
+674,6,20,0.3,"In what year, under the leadership of Superintendent Jim Northup, did Shenandoah National Park establish an Artist-in-Residence Program that is administered by the Shenandoah National Park Trust, the park's philanthropic partner?"
+675,6,20,0.3,In what year was the minor planet 3586 Vasnetsov discovered?
+676,12,20,0.6,"In the 2020 census, what was the population of Seneca Township in Lenawee County?"
+677,13,20,0.65,During what year did Tatsuo Miyajima have his first solo exhibition?
+678,13,20,0.65,"In what year did John William Robert Kerr, 7th Marquess of Lothian, enter the House of Commons as a representative for Huntingdon?"
+679,5,20,0.25,"What is the depth of Wular Lake in meters, located in Jammu & Kashmir?"
+680,6,20,0.3,"What was the economy rate of S. N. Thakur per over in the match between CSK and DC in IPL 2019 that happened on May 10, 2019?"
+681,19,20,0.95,What is the name of the individual who was awarded the Paul Karrer Gold Medal in 2004?
+682,15,20,0.75,During which year did Yayoi Kusama have her first exhibition in Spain?
+683,10,20,0.5,Which religion is the third largest among Singaporean residents based on the 2020 census?
+684,0,20,0.0,In which Swiss municipality was the painter Jean Preudhomme baptized in 1732?
+685,6,20,0.3,During what year did Isa Genzken divorce Gerhard Richter?
+686,8,20,0.4,"How many UN Volunteers served in 54 United Nations missions, agencies, funds, and programs across the globe in 2019?"
+687,20,20,1.0,From which president did Yo-Yo Ma receive the Presidential Medal of Freedom?
+688,19,20,0.95,"In Season 1 of The Bachelor, which contestant was a waitress at Hooters?"
+689,1,20,0.05,"In which year was a replacement pink donut with sprinkles sculpture unveiled in Springfield, New Zealand following arson?"
+690,17,20,0.85,"Who was the chief guest of the eighteenth convocation of Indira Gandhi National Open University, New Delhi, held in 2007?"
+691,5,20,0.25,"In which month and year did American mathematics professor and blackjack researcher Edward Oakley Thorp first get married to his wife, Vivian?"
+692,1,20,0.05,"The first public showings of ""Another Day in America"" by Laurie Anderson were in which city?"
+693,7,20,0.35,"Babymetal's song ""Road of Resistance"" charted at what number on the Billboard World Digital Songs chart for the week of February 21, 2015?"
+694,3,20,0.15,"What character did Julie Depardieu play in the TV movie ""La Passion du Docteur Bergh""?"
+695,19,20,0.95,Who won the first National Kho Kho Championship in England in 2015?
+696,2,20,0.1,Who won the Florence Nightingale David Award in 2015?
+697,4,20,0.2,"What is the name of the type of cancer that Fatima Sydow, a renowned Cape Malay culinary artist, was battling before she passed away?"
+698,20,20,1.0,What advanced reservoir simulation technology did Aramco unveil in 2010?
+699,9,20,0.45,In which year was the Kangri cancer effect first studied?
+700,14,20,0.7,"On which day, month, and year did Anugrah Narayan Sinha become the Deputy Premier cum Finance Minister of Bihar province?"
+701,20,20,1.0,In what city did Richard Serra meet composer Philip Glass?
+702,20,20,1.0,What were Terry Kath's famously ironic last words?
+703,17,20,0.85,Who was the Friday night headliner of ArcTanGent 2013 on the Arc stage?
+704,0,20,0.0,"On which day, month, and year was the domain ""indianexpress.com"" registered?"
+705,5,20,0.25,From what university did Bill Brown (professor at the University of Chicago and critical theorist) receive his B.A.?
+706,12,20,0.6,"What year was the municipality of El Cocuy, Boyacá, Colombia, founded?"
+707,11,20,0.55,In which year was Greta Garbo awarded the Litteris et Artibus royal medal?
+708,8,20,0.4,"What month, day, and year did Brenda Gayle Hayes, wife of W. V. Grant, die?"
+709,0,20,0.0,What year did Cornelia Parker have her first solo museum exhibition?
+710,1,20,0.05,The first clock installed outside of the family farm of Alberto Olvera Hernández was for the Santiago Apostol Church in which small town in Mexico?
+711,20,20,1.0,What's the secret identity of the third Phantom Lady?
+712,19,20,0.95,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?
+713,4,20,0.2,"What were the date, month, and year that Jody Williams, the fourth season winner of South African Idols, was born?"
+714,12,20,0.6,"On what day, month, and year did Camarillo Plaza in California unveil a 13-foot (4.0 m) in diameter floral clock for the first time?"
+715,17,20,0.85,"What neologism, which gained widespread use in the 21st century, identifies the date on which the day and night are exactly the same?"
+716,10,20,0.5,What is the surname of the individual who won the Linus Pauling Award in 1969?
+717,14,20,0.7,"In which day, month, and year was the municipality of La Victoria, Boyacá, Colombia, founded?"
+718,10,20,0.5,"What year was the municipality of Jardín, Antioquia, Colombia, founded?"
+719,17,20,0.85,"What year was the municipality of Santo Domingo, Antioquia, Colombia, founded?"
+720,20,20,1.0,Who started Game 5 of the '04 ALCS for the Red Sox?
+721,11,20,0.55,"What was the day, month, and year when Adrian Robert James Pettigrew, an English former professional footballer, was born?"
+722,17,20,0.85,In which year did Maryam Mirzakhani (an Iranian mathematician) become a professor at Stanford University?
+723,19,20,0.95,"What day, month, and year was Kelly Clarkson's album ""Piece by Piece"" released on CD in Brazil?"
+724,7,20,0.35,Which football club won the inaugural Hessenpokal?
+725,20,20,1.0,How many total lunar eclipses occurred on Earth in the year 1967?
+726,20,20,1.0,"What were the month and year when the WhatsApp file upload limit was raised from 100 MB to 2 GB, and the maximum group size increased to 512 members?"
+727,16,20,0.8,"For which garden was the ""Neptune and Triton"" sculpture carved?"
+728,5,20,0.25,What year did Kathryn Shaw step down as the Artistic Director of Studio 58?
+729,20,20,1.0,"Which Salvador Dalí painting was described as ""a vast human body breaking out into monstrous excrescences of arms and legs tearing at one another in a delirium of auto-strangulation""?"
+730,0,20,0.0,What was Pankaj Mithal's position just before being appointed as a judge of the Supreme Court of India?
+731,16,20,0.8,In which year was Jamini Roy (an Indian painter) awarded the Padma Bhushan by the Government of India?
+732,12,20,0.6,"On what day, month, and year did Taiwanese conductor and violinist Felix Chen die?"
+733,11,20,0.55,In what year was the beetle species Conalia helva described?
+734,20,20,1.0,What Terraria patch added biome-specific stalactites to the underground areas?
+735,5,20,0.25,From which university did computer scientist Jeanne Clare Adams receive her B.S. degree in Economics in 1943?
+736,15,20,0.75,"The song ""The Hawk of Lebanon"" is about which Hezbollah leader?"
+737,20,20,1.0,What did Daemon say to Vaemond before killing him in HOTD Season 1?
+738,20,20,1.0,"What was the name of the piece Dr. Lucy Jones composed and made a music video for in 2019, which she described as her musical interpretation of global temperature data from 1880 to 2017?"
+739,20,20,1.0,"As of 2022, what is the name of the most spoken language in the Tharparkar region of Sindh, Pakistan?"
+740,20,20,1.0,"What city was Richard Serra in when he created his work ""To Lift""?"
+741,10,20,0.5,In what city was the first International Stroke Conference held?
+742,14,20,0.7,How many singles did Chip Fields-Hurd record for Buddah Records?
+743,14,20,0.7,What is the maximum depth of the Mediterranean Sea in meters?
+744,20,20,1.0,What is the name of the project that won the 2008 ACM Software System Award?
+745,17,20,0.85,"What was saxophonist ""Buster"" Smith's full birth name?"
+746,16,20,0.8,"What was the date, month, and year when ""Selective Availability"" was discontinued as a result of the 1996 executive order, allowing civilian users to receive a non-degraded signal globally?"
+747,8,20,0.4,"What were the month, day, and year Whig politician James Vernon the Younger was born?"
+748,12,20,0.6,In what episode and season of Scandal did Olivia find out that her mother is a terrorist?
+749,20,20,1.0,"What is the name of the man who purchased Belmont on St. Saviour's Hill, Jersey, UK, in 1822?"
+750,20,20,1.0,What is the chemical name of the drug previously known to treat bacterial infections that Dr. William Schwartz discovered also acts as a diuretic in people with congestive heart failure?
+751,19,20,0.95,"What is the name of the 11th song on ""The Last Unicorn"" soundtrack album?"
+752,19,20,0.95,On which month and year did Sahara Khatun attract criticism for her discriminatory comments asking Hindus to cut their Janmashtami celebrations short so that it did not clash with Ramadan?
+753,5,20,0.25,What was Stephen Resnick's cause of death?
+754,20,20,1.0,What is the name and surname of the photographer who first invented a tool to coat calotype paper called the Buckle Brush?
+755,10,20,0.5,In what year was Niels Erik Norlund awarded a Gold Medal for an essay on continued fractions?
+756,19,20,0.95,What album did Kinoko Teikoku release in 2014?
+757,8,20,0.4,"On what day, month, and year was Murray Nicoll, the Australian journalist who reported from his own burning home during the 1983 Ash Wednesday bushfires in Australia, born?"
+758,20,20,1.0,Which year was the actinide concept proposed?
+759,20,20,1.0,Which genus was the ruby-throated bulbul moved to from *Turdus* before finally being classified in the genus *Rubigula*?
+760,4,20,0.2,"What was Bindy Johal's age in years when he immigrated to Vancouver, British Columbia, with his parents during his childhood?"
+761,12,20,0.6,"What month, date, and year was Sicily Sewell released from the TV show ""One on One""?"
+762,7,20,0.35,In what year did Otton Nikodym show how to produce a subset 𝑁 of the unit square with area(𝑁) = 1 such that for each point 𝑥 ∈ 𝑁 there is a line intersecting 𝑁 in the single point 𝑥?
+763,20,20,1.0,Who was the recipient of the Leslie Fox Prize for Numerical Analysis in 2017?
+764,7,20,0.35,"What month, day, and year was the Köln Frankfurter Straße station opened?"
+765,20,20,1.0,The Alpine musk deer is the state animal of which Indian state?
+766,17,20,0.85,"What year did Kinoko Teikoku release their first single ""Taikutsu Shinogi"" (退屈しのぎ)?"
+767,15,20,0.75,What was the name of New York's National Academy of Design in 1825?
+768,7,20,0.35,What year was LEGO part ID 852 first used?
+769,13,20,0.65,Which scientist received the William Henry Twenhofel Medal in 1978?
+770,20,20,1.0,How many goals did Diogo Jota score for Liverpool in the 2021-2022 EFL Cup?
+771,5,20,0.25,"In which month of 2005 was the Lal Bahadur Shastri Dam, also known as the Almatti Dam, located on the Krishna River in North Karnataka, India, completed?"
+772,20,20,1.0,"What's the notion to which the lexical semantic map in Figure 4 of the paper ""New Avenues and Challenges in Semantic Map Research"" is dedicated?"
+773,20,20,1.0,"What were the names of the three announcers of the radio show ""The American Album of Familiar Music""?"
+774,13,20,0.65,"What year was the municipality of Alejandría, Antioquia, Colombia, founded?"
+775,20,20,1.0,"For the original Groove Coaster game for iOS, all the original songs were by Hirokazu Koshio (COSIO) and whom?"
+776,20,20,1.0,"What was the date, month, and year when France proposed that the UN Security Council call for ""a rapid and massive withdrawal"" from Kuwait along with a statement to Iraq that Council members would bring their ""active contribution"" to a settlement of the region's other problems?"
+777,14,20,0.7,"What day, month, and year was the municipality of San Juan de Urabá, Antioquia, Colombia, founded?"
+778,4,20,0.2,"What river borders the west of Goldsboro, NC?"
+779,7,20,0.35,At what age did Welsh scholar Merryl Wyn Davies convert to Islam?
+780,0,20,0.0,Which scientists received the American Chemical Society Award in Pure Chemistry in 1937?
+781,5,20,0.25,"Where is Leonard Perry Jr., the college basketball coach, originally from?"
+782,5,20,0.25,"The K-class blimp (1938), the K-14, had a total diameter of what in meters?"
+783,11,20,0.55,What year was Mary Engle Pennington inducted into the National Inventors Hall of Fame?
+784,20,20,1.0,What soccer team was the first to be sponsored by the brand New Balance in England?
+785,13,20,0.65,What was the name of the common-law husband of the Indian-Canadian serial killer Simmi Kahlon?
+786,6,20,0.3,"On 30 November 1657, who proclaimed himself emperor at Ahmedabad?"
+787,20,20,1.0,What camera has the world's first dual-driven shutter system?
+788,20,20,1.0,Which of the three Olympic fencing weapons was the last one to transition to using electrical equipment?
+789,7,20,0.35,In which year was Whig politician James Vernon the Younger appointed Serjeant of the Chandlery?
+790,20,20,1.0,What role did Hugh Ledigo play for The Jazzmen at the time of Kenny Ball's death (March 2013)?
+791,6,20,0.3,How many days was Kaitlin Armstrong on the run from authorities for killing Moriah Wilson?
+792,10,20,0.5,In which month and year did KTH's R1 reactor achieve criticality?
+793,20,20,1.0,Who is the new employee that appears in Episode 1 of Severance?
+794,15,20,0.75,"How many months after his wife, Hilde, died did Jurgen Aschoff also pass away?"
+795,8,20,0.4,"What were the day, month, and year when Google released a version of Chrome on Windows that added hardware-accelerated H.264 video decoding?"
+796,20,20,1.0,Who was the first president of the Supreme Court of Argentina?
+797,6,20,0.3,"As of 2022, in total, how many designated UNESCO areas have Great Apes?"
+798,10,20,0.5,"On what month, day, and year did Ketanji Brown Jackson's service as a circuit judge end?"
+799,20,20,1.0,"What was the name of Claudio Bunster Weitzman, the Chilean theoretical physicist, until 2005?"
+800,12,20,0.6,"When (month-day-year) was ""I Could Have Been Your Cellmate"" released?"
+801,1,20,0.05,"In which year was the municipality of Remedios, Antioquia, Colombia, founded?"
+802,20,20,1.0,"Which art dealership did Peter Arrell Browne Widener buy ""Portrait of Elena Grimaldi Cattaneo"" from in 1906?"
+803,20,20,1.0,"What is the name of the man buried at Paddington Cemetery in London in 1767, with an epitaph that reads, ""Tho' sweet as Orpheus thou couldst bring / Soft pleadings from the trembling string""?"
+804,20,20,1.0,"What was the first line after the salutation in the letter sent to Sri Biswambhar Goswami by A.C. Bhaktivedanta, also known as A.C. Bhaktivedanta Swami Prabhupada, on December 25, 1956?"
+805,19,20,0.95,What is the Edo name of the crown traditionally worn by the Iyoba (Queen Mother) of the Oba of Benin?
+806,16,20,0.8,"Charles Saatchi had his first ""Young British Art"" show during what year?"
+807,20,20,1.0,What is the secret identity of Mark's neighbor in Season 1 of Severance?
+808,13,20,0.65,"In which month and year did Apple add the ability for users to speak ""Hey Siri"" to enable the assistant without the requirement of physically handling the device?"
+809,14,20,0.7,"What day, month, and year did Knud Nellemose, the Danish sculptor, pass away?"
+810,16,20,0.8,Who is Gabby Arteta married to in Season 1 of Severance?
+811,6,20,0.3,In what year was the beetle species Conaliamorpha lutea described by Ermisch?
+812,20,20,1.0,"What two other events did Phanas of Pellene manage to win in the Olympics of 521 BCE, besides the race in armor, also known as the hoplitodromos?"
+813,7,20,0.35,What is the name of the 28th song on the official CD release of Kirby Star Allies: The Original Soundtrack?
+814,20,20,1.0,What school was Aleister Crowley first sent to at the age of 8?
+815,20,20,1.0,"Who directed ""Range of Emotions,"" Season 8, Episode 1 of ""Girlfriends""?"
+816,20,20,1.0,Name the mission director of the Rohini Technology Payload (RTP) satellite launch in 1979.
+817,16,20,0.8,In which year was Ruth Wilson Gilmore elected as a member of the American Academy of Arts and Sciences?
+818,11,20,0.55,"What were the month, day, and year Sir Nathaniel Brent, English college head, died?"
+819,0,20,0.0,What country won more equestrian medals than any other team at the 2004 Olympic Games in Athens?
+820,5,20,0.25,What is the full name of the Indian politician who is quoted comparing Kashmir's Martyrs' Day with the Jallianwala Bagh Massacre?
+821,11,20,0.55,"On which day, month, and year was the RS-1 satellite launched from the Satish Dhawan Space Centre in India?"
+822,13,20,0.65,"What is the month, day, and year that Olympic athlete Merwin ""Marvin"" Graham died?"
+823,20,20,1.0,What was the name of Project Zero Dawn's Extinction Failsafe Protocol in the video game Horizon Zero Dawn (2017)?
+824,20,20,1.0,How many CDs is the Sen no Kiseki IV - The End of Saga - original soundtrack?
+825,10,20,0.5,What was Jitendra Kumar Maheshwari's position just before being appointed as a judge of the Supreme Court of India?
+826,10,20,0.5,"What city did Ciara perform in on May 29, 2015, for her Jackie Tour?"
+827,20,20,1.0,What is the name of the village in Jammu and Kashmir named after the Sufi saint Baba Payam Uddin Reshi?
+828,14,20,0.7,"What was the year when the Express Tribune (newspaper) reported, ""The Aga Khan University Hospital has become the first medical center to introduce the new advanced brain surgery technology, Neuro-Robotic Exoscope, in Pakistan""?"
+829,16,20,0.8,Who was awarded the Calogero Vinti Prize in 2019?
+830,12,20,0.6,"As of 2022, what is the population of Mersin Province?"
+831,20,20,1.0,Who won the silver medal in men's individual foil fencing in the Tokyo 2020 Olympics?
+832,18,20,0.9,Who was Horacio Coppola's second wife?
+833,20,20,1.0,"What was Darnell's occupation before he was a mechanic in the series ""Girlfriends""?"
+834,20,20,1.0,"Which famous video game character is featured in the music video for Die Ärzte's song ""Men Are Pigs""?"
+835,3,20,0.15,With what award was Sheila Levrant de Bretteville honored in 2009 by the New York Art Directors Club?
+836,11,20,0.55,The first brief description of Agrilus planipennis was published by Léon Fairmaire in which French journal in 1888?
+837,0,20,0.0,Who was awarded the 2020 Euler Medal by the Institute of Combinatorics and Its Applications?
+838,11,20,0.55,"What's the month, day, and year of the online publication of the paper ""Articulatory constraints on stop insertion and elision in consonant clusters""?"
+839,20,20,1.0,What is the name of the performance Marina Abramović and Uwe Laysiepen performed in 1978?
+840,9,20,0.45,"In what year did Washington, D.C.'s Gay Pride Day first name a person of color as the Grand Marshal of its parade?"
+841,8,20,0.4,"On what day, month, and year did the Canadian Centre for Inquiry's Think Again! TV document one of Popoff's performances in Toronto?"
+842,20,20,1.0,"Who did Wangechi Mutu collaborate with on ""Exhuming Gluttony: A Lover's Requiem""?"
+843,7,20,0.35,"In 2006, how many dollars were Hillsong stripped of from the government grant on the grounds they had faked the Indigenous endorsement that was required to obtain it?"
+844,8,20,0.4,In what year was Yo-Yo Ma inducted into the Classical Music Hall of Fame?
+845,15,20,0.75,"What day, month, and year was Lauren Anne Dickason found guilty of murdering her three children in Timaru, New Zealand?"
+846,9,20,0.45,"According to the 2011 Indian census, what was the population of Handwara, a sub-district of Kupwara in J&K?"
+847,20,20,1.0,How many years was Tomb Raider: The Ride at Kings Island in operation before being rethemed?
+848,1,20,0.05,Which ward in Tokyo was the AT-1 phono cartridge created in?
+849,7,20,0.35,In what year did Welsh broadcaster Louise Elliott join Jamie Owen as host of a weekday morning show on BBC Radio Wales?
+850,20,20,1.0,"What were the day, month, and year when the first unassisted off-Earth Twitter message was posted from the International Space Station by a NASA astronaut?"
+851,14,20,0.7,"The drawing of William Buell Sr.'s (1751-1832) house he built, displayed on the historic plaque installed in 2006 at the intersection of Water Street West and Home Street in Brockville, Ontario, was drawn in 1887 by which Brockville artist?"
+852,2,20,0.1,What is the height of the Space Shuttle Atlantis in meters?
+853,0,20,0.0,In which episode from Season 4 of Regular Show do Mordecai and Rigby have mullets again?
+854,20,20,1.0,What was the name of the location where the stone came from to replace the 199 wooden steps at Whitby Abbey in 1774?
+855,0,20,0.0,What was the rate of climb of the Grumman F4F-3 Wildcat (1937) in meters per second?
+856,5,20,0.25,Who painted the still life oil painting of canned goods that was featured on Maine's 2011 Common Ground Country Fair poster?
+857,8,20,0.4,"In which year did Amrita Sher-Gil's (a Hungarian-Indian painter) family move to Summer Hill, Shimla, India?"
+858,20,20,1.0,How many weeks did Letecia Stauch's trial last?
+859,19,20,0.95,Which Indian squash player won the 2017 Men’s Makati Open Squash tournament?
+860,20,20,1.0,Who won the Anonymous Was A Woman award with a pure drawing in 2019?
+861,11,20,0.55,"What is the name of the first Catholic church in The Woodlands, Texas?"
+862,19,20,0.95,Who adopted Jett Williams in 1954?
+863,20,20,1.0,In which township was Max Vuyisile Sisulu born?
+864,20,20,1.0,What is the full name of the Ugandan woman who had given birth to 44 children by the age of 36?
+865,20,20,1.0,"Which glacier is known as the ""Third Pole""?"
+866,14,20,0.7,How many years was the scholarship that Mary Fairchild MacMonnies Low won from the St. Louis School of Fine Arts for?
+867,0,20,0.0,What was the name of the NS Class 1311 train in the NS Class 1300 series?
+868,20,20,1.0,What was the species of the first animal featured on YouTube?
+869,9,20,0.45,Who was the 14th Chief Justice of Kenya?
+870,20,20,1.0,How many assists did Kostas Tsimikas have across all competitions in the 2021-2022 season?
+871,12,20,0.6,In which season and episode of Peaky Blinders do Tommy and Alfie discuss crossing the line?
+872,20,20,1.0,What is the last name of the player who got a yellow card in the 71st minute of the match between Germany and Sweden during the 2018 FIFA World Cup?
+873,9,20,0.45,On which year was Paul Holdengräber awarded the Austrian Decoration for Science and Art?
+874,8,20,0.4,"What year was the municipality of Chivatá, Boyacá, Colombia, founded?"
+875,7,20,0.35,"On which day, month, and year was Max Vuyisile Sisulu born?"
+876,1,20,0.05,"Before the New 52, who was responsible for Rainbow Raider's death?"
+877,10,20,0.5,"What is the name of the firm that Nelle Porter leaves to join Cage & Fish in Ally McBeal Season 2, Episode 1?"
+878,15,20,0.75,What was the year when it was announced that Chrome would be completely revamped using Google's Material You design language?
+879,9,20,0.45,What is the wheelbase of the Honda CL125 in millimeters?
+880,20,20,1.0,Who was the first visual artist to be awarded the Peace Prize of the German Book Trade?
+881,10,20,0.5,"What are the dimensions in centimeters of the painting ""Holy Mount Athos"" from The Slav Epic?"
+882,10,20,0.5,What was the year when Cléo Hamon began learning to skate?
+883,20,20,1.0,What was the name of the observatory in which 259 Aletheia was discovered in 1886?
+884,16,20,0.8,Name the enzyme with an enzyme commission number of 4.1.1.65.
+885,20,20,1.0,What is the surname of the individual who won the Gibson-Fawcett Award in 2018?
+886,11,20,0.55,"What date (day, month, and year) was Robert McKee, the Maryland politician who resigned from the House of Delegates in 2008, born?"
+887,20,20,1.0,Which Iranian organization did Mahlagha Mallah help to found in 1993?
+888,20,20,1.0,Who won the 19th edition of the Women’s Asian Individual Squash Championships (AISC)-2017?
+889,20,20,1.0,What baseball team won the Burrard League Championship in 1940?
+890,11,20,0.55,"In which year was the municipality of La Uvita, Boyacá, Colombia, founded?"
+891,10,20,0.5,"In the 1900 report ""Clays of New York, Their Properties and Uses,"" in the Mineralogy of Clays section, it discusses the experiments of Vogt, which show that kaolinite is not the only substance that remains in suspension for a long time. Tests include potash mica, orthoclase from Norway, and what other mineral from what location?"
+892,20,20,1.0,"What is the surname of the individual who won the Robert Boyle Prize for Analytical Science, formerly called the Boyle Medal, in 2012?"
+893,7,20,0.35,"In which year did Julian Bradley, the first Black Republican to serve in the Wisconsin Senate and only the second Black Republican to serve in the Wisconsin Legislature, first move to La Crosse, Wisconsin, with his mother?"
+894,9,20,0.45,Who was awarded The Oceanography Society's Jerlov Award in 2008?
+895,20,20,1.0,Who won the Margaret Oakley Dayhoff Award in 2011?
+896,20,20,1.0,"Who started a ""Free Theatre"" at the Ferrer Center in late 1914?"
+897,15,20,0.75,"In which year did the former PM of J&K, Mehr Chand Mahajan, become a judge of the Lahore High Court?"
+898,20,20,1.0,"Who reversed Limann's boycott of Gaddafi's Libya, allowing the Black Stars to compete in the 1982 African Cup of Nations?"
+899,20,20,1.0,What was the name of the venue where the 1993 Scandinavian Masters golf tournament happened?
+900,20,20,1.0,What is the name of the photograph that was sold for just under four million dollars in 2011 and became the most expensive photograph sold at that time?
+901,2,20,0.1,The Wandanlage stereo system was originally released in which year?
+902,5,20,0.25,"On what month, day, and year did Noel Fielding receive an honorary master's degree from Buckinghamshire New University?"
+903,5,20,0.25,"How many episodes of ""Numbertime"" did Toby Jones write?"
+904,13,20,0.65,"What is the day, month, and year that the ten venues of the 2010 FIFA World Cup were officially announced?"
+905,1,20,0.05,At what age did Viktor Vasnetsov pass away?
+906,6,20,0.3,How many inductees did the American Classical Music Hall of Fame have in 2007?
+907,18,20,0.9,What country was the first to democratically elect a woman as president?
+908,8,20,0.4,What is the apparent visual magnitude of Gliese 146?
+909,18,20,0.9,"What was the name of the episode in which Shai appeared on Family Matters, Season 5, Episode 15?"
+910,11,20,0.55,What is the name of the school where the Kaki Tree Project did its first planting?
+911,16,20,0.8,At which university did Jurgen Aschoff study medicine?
+912,5,20,0.25,Armsia petasus is endemic to which country?
+913,13,20,0.65,In what year did Swiss painter Benjamin Samuel Bolomey become a pupil of Joseph-Marie Vien?
+914,20,20,1.0,"What are the day, date, month, and year of birth of the first Prime Minister of the Gold Coast (now Ghana)?"
+915,9,20,0.45,"On what day, month, and year did the Philippines ratify the Southeast Asian Nuclear-Weapon-Free Zone Treaty?"
+916,3,20,0.15,"What is the name of the eighth track on the album ""These Two Windows"" by Alec Benjamin?"
+917,8,20,0.4,Who is known to be the first female museum curator in Spain's National Archaeological Museum (Madrid)?
+918,3,20,0.15,"In which year was the municipality of Carepa, Antioquia, Colombia, founded?"
+919,0,20,0.0,What month and year did Canon launch the EOS R50?
+920,2,20,0.1,"In Hz, what was the sampling rate used for recording EEG signals from the six participants in the 2021 research paper titled ""EEG-Based Driving Fatigue Detection Using a Two-Level Learning Hierarchy Radial Basis Function"" by Ziwu Ren et al.?"
+921,6,20,0.3,Who formed the Dubai-based band Sho? in June 2009?
+922,13,20,0.65,What month and year was the first public demonstration of televised silhouette images in motion?
+923,2,20,0.1,At what university did Leslie Gabriel Valiant spend the year 1973-74 as a visiting assistant professor?
+924,9,20,0.45,What year did Heisuke Hironaka establish a philanthropic foundation called the Japan Association for Mathematical Sciences?
+925,14,20,0.7,"Who served as the first Deputy Commissioner of the Pherzawl District, located in the southern part of Manipur, India?"
+926,18,20,0.9,"What key signature was ""Sing Out"" by Ron Kenoly recorded in?"
+927,9,20,0.45,In what year did Charlton Publications sell Hit Parader?
+928,6,20,0.3,"What were the month, day, and year Elizabeth Carey, Lady Berkeley, was born?"
+929,17,20,0.85,"What day, month, and year did the 7th All-Africa Games end?"
+930,20,20,1.0,What academy did Isa Genzken transfer to and finish studying fine arts and art history?
+931,9,20,0.45,"Julie Mehretu's 'Empirical Construction, Istanbul' is from what year?"
+932,10,20,0.5,In which city was the linguist Georgy Konstantinovich Danilov born?
+933,20,20,1.0,"How many siblings did Elizabeth Spencer, Baroness Hunsdon, have?"
+934,18,20,0.9,Who became the winner of the first-ever women's event in the Nash Cup in Canada?
+935,6,20,0.3,In what year did Mullvad begin supporting connections via the OpenVPN protocol?
+936,6,20,0.3,"Within plus or minus one minute, when was Pepe given a yellow card in the Champions League semi-final match between Real Madrid and Man City in 2016?"
+937,12,20,0.6,What title did the Royal Academy of Arts appoint to Cornelia Parker in 2010?
+938,1,20,0.05,Who was the recipient of the John Tuzo Wilson Medal in 2000?
+939,16,20,0.8,During which years was Otto Schlüter a professor of geography at the University of Halle?
+940,20,20,1.0,What is the first and last name of the first woman to chair the American Heart Association Board of Directors?
+941,9,20,0.45,In what year did the aerospace scientist Hans Wolfgang Liepmann receive the Ludwig-Prandtl-Ring Award?
+942,20,20,1.0,"What was the first city and state where The Sopranos episode ""Full Leather Jacket"" was filmed?"
+943,18,20,0.9,Who played Creon in Antigone at the Epidaurus Festival 2022?
+944,14,20,0.7,"In which year was the municipality of Buriticá, Antioquia, Colombia, founded?"
+945,20,20,1.0,"Who set the Guinness World Record by building the largest Nerf gun, measuring 3.81 meters (12 feet 6 inches), on October 15, 2021?"
+946,16,20,0.8,What was the title of the engineer and scientist Ahmet Cemal Eringen's Ph.D. dissertation?
+947,20,20,1.0,What's the first song by Phoebe Bridgers that features Sara Watkins?
+948,20,20,1.0,"In the episode ""Myth of Fingerprints"" from Law and Order, who played the character named Erica?"
+949,14,20,0.7,"As of 2020, what is the number of academic staff in the University of Cambridge?"
+950,11,20,0.55,In which year did Dr. Abu Baker Asvat step down as a leader of the Transvaal Cricket Board?
+951,10,20,0.5,"Which year did Emmanuel Radnitzky, an American visual artist, enroll in the Ferrer School?"
+952,1,20,0.05,"What is the name of the second song on Disc 1 of The Legend of Heroes ""Sora no Kiseki FC & SC"" Super Arrange Version album?"
+953,10,20,0.5,"When (month-day-year) was ""Amazing Love"" by the Mississippi Mass Choir released?"
+954,7,20,0.35,"In which volume and issue of the journal Linguistics was the paper ""Articulatory constraints on stop insertion and elision in consonant clusters"" originally published?"
+955,0,20,0.0,Which female biochemist received the Francis P. Garvan–John M. Olin Medal in 1946?
+956,14,20,0.7,What is the cost of Full Moon Grass sold by Patches in Demon's Souls (2009)?
+957,9,20,0.45,"How many balls did Hardik Pandya play in the Indian Premier League 2019 final match between CSK and MI on May 12, 2019?"
+958,6,20,0.3,"What month, day, and year did the second session of the 4th Parliament of Singapore commence?"
+959,19,20,0.95,What was the model number of the first Betamax VCR in the US?
+960,20,20,1.0,What is the first name and surname of the food scientist who received the first IFT Industrial Scientist Award in 1994?
+961,10,20,0.5,In what year was Louis Moreau Gottschalk forced to leave the United States due to an alleged affair with a student at Oakland Female Seminary?
+962,19,20,0.95,In what year was Bonaya Adhi Godana first elected to the National Assembly of Kenya?
+963,15,20,0.75,"What year did the chemist Pauline Gracia Beery Mack publish her work ""Colorfastness of Women's and Children's Wearing-Apparel Fabrics""?"
+964,20,20,1.0,Who won the 1997 IJCAI Award for Research Excellence?
+965,20,20,1.0,How many yellow cards were given to Real Madrid in the UCL semi-final 2nd leg in 2021 between Chelsea and Real Madrid?
+966,20,20,1.0,What type of voice did Bessie Smith have?
+967,11,20,0.55,In what month and year was the Flitzer on Surfside Pier retired?
+968,4,20,0.2,Which month and year was William Harrison Standley appointed as the American Ambassador to the USSR?
+969,12,20,0.6,"What was the magnitude of the solar eclipse that occurred on June 21, 2001?"
+970,2,20,0.1,"What is song 3 on disc 2 of the ""Ys Origin"" original soundtrack?"
+971,2,20,0.1,What color is the third stripe from the top of the aromantic pride flag created in 2014?
+972,8,20,0.4,"In which year did Yvette Chauviré's spouse, Constantin Nepokoitchitsky, die?"
+973,11,20,0.55,Who played the electronic drums on P-Model's *Pause*?
+974,20,20,1.0,Who was the first woman elected to the Executive Committee of the African National Congress?
+975,10,20,0.5,"What is the name of the academic editor of the 2021 research paper titled ""Classification of Relaxation and Concentration Mental States with EEG"" by Shingchern D. You?"
+976,9,20,0.45,"Artist J.C. Leyendecker's last original cover for ""The Saturday Evening Post"" was published on what month, day, and year?"
+977,20,20,1.0,How many Targaryen kings had sat on the throne before Maegor the Cruel?
+978,20,20,1.0,What is the name of the astronomer who discovered 216433 Milianleo in 2009?
+979,20,20,1.0,Who was Raúl Alfonsín's first Minister of Defense?
+980,10,20,0.5,"In which year did Aaron Leo Brody, an American food scientist, first earn his Ph.D.?"
+981,17,20,0.85,Who directed S1E8 of Abstract: The Art of Design?
+982,15,20,0.75,What are the stud dimensions of the LEGO part with ID 54093?
+983,13,20,0.65,"What year was the municipality of Saboyá, Boyacá, Colombia, founded?"
+984,11,20,0.55,"On what month, day, and year did Google release the first Google Doodle that used artificial intelligence to make music?"
+985,11,20,0.55,Which year was architect Mary Almy commissioned to work on the Fitchburg Art Museum?
+986,4,20,0.2,What is the maximum length of Krishansar Lake in kilometers?
+987,20,20,1.0,"Which specific dialect did Emma, Lady Hamilton possess that George Romney and the Bishop of Derry ""longed to be near""?"
+988,12,20,0.6,"From which date, month, and year to which date, month, and year did the Indian lawyer L. N. Sinha serve as Solicitor General of India?"
+989,10,20,0.5,"What was the population of Center Township, Clinton County, Iowa, at the time of the 2000 Census?"
+990,12,20,0.6,"What were the first, middle, and last names of the third deputy speaker of the National Assembly of Pakistan?"
+991,18,20,0.9,"In an advertisement on 17 June 1834 in the Halifax Times, Joseph Toler (Canadian artist/gold and silversmith) stated he had moved to what hotel to begin offering ""likenesses""?"
+992,0,20,0.0,Who was the Deputy Speaker of the Tamil Nadu Legislative Assembly when Munu Adhi was the Speaker of the Tamil Nadu Legislative Assembly from 1977 to 1980?
+993,20,20,1.0,Who won the 2017 Kalpana Chawla Award for courage and daring enterprise?
+994,20,20,1.0,"During the 2019 International Photography Awards, who won the Analog / Film Photographer of the Year Award?"
+995,20,20,1.0,"What is the full name of the mathematician who started the publication ""Mathematica Japonicae"" using his own funds in 1948?"
+996,9,20,0.45,"At what day, month, and year was Prof. R.V.R. Chandrashekar Rao appointed Vice Chancellor of Dr. B.R. Ambedkar Open University, Hyderabad?"
+997,19,20,0.95,How many minutes did the Fairey Albacore with Taurus XII used in World War II take to reach 6000 feet altitude in its time to altitude specification?
+998,2,20,0.1,In which city and country was the International Congress of Mathematicians held when Vladimir Voevodsky was awarded his Fields Medal?
+999,8,20,0.4,"Specify the day, month, and year Canon introduced two new UHDgc 2/3-inch Portable Zoom Lenses designed for 4K UHD broadcast cameras."

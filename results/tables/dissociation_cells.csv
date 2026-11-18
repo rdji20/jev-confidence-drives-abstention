@@ -1,0 +1,5 @@
+phase1,confidence,phase2=abstain,phase2=answer
+correct,C high,73,148
+correct,C low,314,123
+incorrect,C high,8,13
+incorrect,C low,249,72

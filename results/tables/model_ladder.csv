@@ -1,0 +1,13 @@
+model,predictors,AIC,pseudoR2,AUROC_in,CV_logloss,CV_acc,std_coefs
+M0,1,1304.1639183752209,0.0,,0.6510942350661364,0.6439999999999999,
+M1,difficulty,1250.8636476523473,0.04246797960112014,0.6559119617558797,0.6241215387780314,0.6439999999999999,difficulty=-0.52 (z=-7.1)
+M2,p1_chosen,1115.3975938196656,0.14649947050720347,0.7491145578895947,0.5561497266996724,0.724,p1_chosen=-0.99 (z=-12.5)
+M3,p1_chosen+difficulty,1116.4126519248,0.14725585907009242,0.7505757554609533,0.5568317296166511,0.722,p1_chosen=-0.95 (z=-10.9); difficulty=-0.08 (z=-1.0)
+M4,p1_jev_confidence+difficulty,1116.2369509926702,0.14739078903524538,0.750824377137274,0.5567661314699819,0.724,p1_jev_confidence=-0.95 (z=-10.9); difficulty=-0.08 (z=-1.0)
+M5,p1_chosen+p1_jev_confidence+difficulty,1118.2351434031982,0.14739217717804864,0.7507284178937819,0.5570768161295013,0.7259999999999999,p1_chosen=+0.11 (z=+0.0); p1_jev_confidence=-1.06 (z=-0.4); difficulty=-0.08 (z=-1.0)
+M6,p1_chosen+selfeval_noul+difficulty,974.0640236779047,0.2581087449548486,0.8175182322562637,0.4856852405327558,0.766,p1_chosen=-0.65 (z=-6.5); selfeval_noul=-1.17 (z=-10.4); difficulty=-0.03 (z=-0.3)
+M7,p1_chosen+p1_jev_confidence+selfeval_noul+difficulty,976.0386795397553,0.2581282080483899,0.8174200921208739,0.4857019336414111,0.767,p1_chosen=-0.22 (z=-0.1); p1_jev_confidence=-0.43 (z=-0.2); selfeval_noul=-1.17 (z=-10.4); difficulty=-0.03 (z=-0.3)
+M8_paper_ext,p1_chosen+difficulty+rag_score+embed_pc1+embed_pc2+embed_pc3+embed_pc4+embed_pc5+embed_pc6+embed_pc7+embed_pc8+embed_pc9+embed_pc10,1068.6658882972495,0.20081805860836355,0.7927542047595785,0.5359126056098608,0.7349999999999999,p1_chosen=-0.97 (z=-10.5); difficulty=-0.08 (z=-1.0); rag_score=-0.45 (z=-5.5); embed_pc1=-0.22 (z=-2.8); embed_pc2=-0.24 (z=-3.1); embed_pc3=-0.11 (z=-1.5); embed_pc4=-0.02 (z=-0.3); embed_pc5=+0.30 (z=+3.7); embed_pc6=-0.18 (z=-2.4); embed_pc7=-0.11 (z=-1.4); embed_pc8=-0.07 (z=-0.9); embed_pc9=-0.16 (z=-2.1); embed_pc10=-0.15 (z=-1.9)
+M9_shape,p1_chosen+p1_margin+p1_entropy+difficulty,1064.3534148357603,0.19030668876823653,0.7872561762858539,0.5308750108262851,0.741,p1_chosen=+0.10 (z=+0.1); p1_margin=+0.25 (z=+0.5); p1_entropy=+1.48 (z=+4.7); difficulty=-0.10 (z=-1.1)
+M3b_gpt4o_diff,p1_chosen+gpt4o_difficulty,1111.1301028776547,0.15131260566904337,0.757548066857422,0.5545284107945128,0.7169999999999999,p1_chosen=-0.91 (z=-10.9); gpt4o_difficulty=-0.20 (z=-2.5)
+M1b_gpt4o_diff,gpt4o_difficulty,1248.3317423628996,0.04441236252689407,0.6485645369530324,0.6238873415398328,0.6439999999999999,gpt4o_difficulty=-0.53 (z=-7.3)
