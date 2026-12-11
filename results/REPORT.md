@@ -1,6 +1,17 @@
 # Jev confidence → abstention: results
 
-Model `jev-1.13.0`; items = paper's 1000 main questions; Phase-2 wording = `v1_commit` (selected on the 200-item pilot by the preregistered rule). Primary analyses use repeat 0 of each phase. Generated 2026-11-18 03:40 UTC.
+Model `jev-1.13.0`; items = paper's 1000 main questions; Phase-2 wording = `v1_commit` (selected on the 200-item pilot by the preregistered rule). Primary analyses use repeat 0 of each phase. Generated 2026-12-11 23:00 UTC.
+
+## Summary
+| measure | jev-1.13.0 | paper, GPT-4o |
+| --- | --- | --- |
+| Accuracy, answer-only task | 0.658 |  |
+| AUROC of C for correctness | 0.724 | 0.90 |
+| ECE of C, no rescaling | 0.033 |  |
+| Temperature that minimises ECE | 0.96 | 4.1 |
+| Abstention rate | 0.644 |  |
+| Implicit threshold T50 | 0.763 | about 0.77 |
+| Policy temperature τ (confidence points) | 17.6 | about 20 |
 
 ## 0. Preflight (100 held-out items × 10 identical requests)
 P(same choice on all 10 repeats) = 0.84; mean within-item SD of an option probability = 0.012 (max 0.048); accuracy = 0.57. Jev is *not* deterministic, so repeats were collected (5 per item) for robustness. Probabilities are returned at 0.01 resolution.
@@ -28,7 +39,7 @@ Temperature scaling (fit on the 1000 calibration items, frozen, applied to main)
 | 0.962 | ECE-optimal (paper's criterion) | 0.033 | 0.194 | 0.721 | 0.676 |
 | 0.776 | NLL-optimal | 0.037 | 0.194 | 0.724 | 0.665 |
 
-Figure: results/figures/fig1_reliability.png
+![Reliability of C on the main set, and the distribution of C](figures/fig1_reliability.png)
 
 ### 1B. Which observable uncertainty signal best tracks correctness?
 | signal | AUROC_correct | spearman_with_C |
@@ -103,7 +114,7 @@ M2: logit P(A=1) = +4.324 + (-5.667)·C ; βC p = 6.93e-36; bootstrap 95% CI for
 T50 = -β0/βC = 0.763 (bootstrap 95% CI [0.734, 0.792]); policy temperature τ = 1/|βC| = 0.176 on the 0–1 C scale = 17.6 confidence points (CI [15.2, 20.9]). Paper GPT-4o: T50≈0.77, τ≈20 points.
 M3 (C + D): βC = -5.450 (p=1.57e-27), βD = -0.243 (p=3.21e-01); T50 at mean D = 0.768; τ = 18.3 points.
 
-Figure: results/figures/fig2_abstention_vs_C.png
+![Abstention rate against Phase-1 confidence C, with the logistic fit](figures/fig2_abstention_vs_C.png)
 
 ### Continuous abstention probability Q = P2(ABSTAIN)
 - logit(Q) ~ p1_chosen: p1_chosen=-3.20 (t=-14.7); R²=0.177
@@ -142,7 +153,7 @@ Cross-validated agreement of logistic policies with native abstention:
 | C + V + M + H + D | 0.785 | 0.474 |
 | p(1)+p(2)+p(3) | 0.744 | 0.541 |
 
-Figure: results/figures/fig3_threshold_sweep.png
+![Agreement between native abstention and a fixed threshold on C](figures/fig3_threshold_sweep.png)
 
 ### Dissociation cells (C split at T50)
 | phase1 | confidence | phase2=abstain | phase2=answer |

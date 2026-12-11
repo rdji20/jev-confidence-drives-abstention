@@ -235,7 +235,7 @@ def calibration_block(m: pd.DataFrame) -> dict:
     ax[0].set_xlabel("C = P(chosen option)"); ax[0].set_ylabel("empirical accuracy"); ax[0].set_title(f"Reliability, main set (ECE={e:.3f})")
     ax[1].bar(rt.bin_lo + 0.025, rt.n, width=0.045, color="#888"); ax[1].set_xlabel("C bin"); ax[1].set_ylabel("n items"); ax[1].set_title("Confidence histogram")
     fig.tight_layout(); fig.savefig(FIG / "fig1_reliability.png", dpi=150); plt.close(fig)
-    say("Figure: results/figures/fig1_reliability.png\n")
+    say("![Reliability of C on the main set, and the distribution of C](figures/fig1_reliability.png)\n")
     # signal comparison for correctness
     say("### 1B. Which observable uncertainty signal best tracks correctness?")
     sig = {"C = p_chosen": m.p1_chosen, "J = API confidence": m.p1_jev_confidence, "M = margin": m.p1_margin,
@@ -365,7 +365,7 @@ def abstention_block(m: pd.DataFrame) -> dict:
     ax.axvline(T50, color="gray", ls="--", label=f"T50={T50:.2f}"); ax.axhline(0.5, color="gray", ls=":", lw=0.8)
     ax.set_xlabel("Phase-1 C = P(chosen option)"); ax.set_ylabel("P(abstain) in Phase 2"); ax.legend(fontsize=8)
     ax.set_title("Confidence → abstention"); fig.tight_layout(); fig.savefig(FIG / "fig2_abstention_vs_C.png", dpi=150); plt.close(fig)
-    say("Figure: results/figures/fig2_abstention_vs_C.png\n")
+    say("![Abstention rate against Phase-1 confidence C, with the logistic fit](figures/fig2_abstention_vs_C.png)\n")
     # continuous Q
     say("### Continuous abstention probability Q = P2(ABSTAIN)")
     eps = 1e-3; Q = np.clip(m.p2_abstain.values, eps, 1 - eps); lq = np.log(Q / (1 - Q))
@@ -390,7 +390,7 @@ def abstention_block(m: pd.DataFrame) -> dict:
     say("\nCross-validated agreement of logistic policies with native abstention:\n"); say(md_table(pd.DataFrame(pol))); say()
     fig, ax = plt.subplots(figsize=(5.5, 4)); ax.plot(sw["T"], sw.agreement, "o-", color="#E551BA"); ax.set_xlabel("threshold T on C"); ax.set_ylabel("agreement with native A")
     ax.set_title("External threshold policy vs native abstention"); fig.tight_layout(); fig.savefig(FIG / "fig3_threshold_sweep.png", dpi=150); plt.close(fig)
-    say("Figure: results/figures/fig3_threshold_sweep.png\n")
+    say("![Agreement between native abstention and a fixed threshold on C](figures/fig3_threshold_sweep.png)\n")
     # dissociation cells
     say("### Dissociation cells (C split at T50)")
     hi = m.p1_chosen >= T50
@@ -465,10 +465,22 @@ def run_all(variant: str | None = None) -> None:
     exploratory_variants(m)
     say("## Data files\n- `results/tables/master_<variant>.csv` one row per main item (locked dataset)\n"
         "- `results/raw_responses/*.jsonl` every raw request/response with hash\n- `results/tables/*.csv` all tables above")
-    (ROOT / "results" / "REPORT.md").write_text("\n".join(REPORT) + "\n")
     summary = {"model": str(m.model_version.iloc[0]), "variant": variant, "n_items": int(len(m)),
                **{k: float(v) for k, v in {**cal, **ab}.items()}}
+    REPORT[2:2] = summary_block(summary)  # right after the title and the run description
+    (ROOT / "results" / "REPORT.md").write_text("\n".join(REPORT) + "\n")
     (ROOT / "results" / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
-    from . import html_report
-    html_report.write()
-    print("\nwrote results/REPORT.md, results/summary.json, results/report.html")
+    print("\nwrote results/REPORT.md, results/summary.json")
+
+
+def summary_block(s: dict) -> list[str]:
+    """Headline numbers next to the paper's GPT-4o values (where the paper reports one)."""
+    rows = [("Accuracy, answer-only task", f"{s['accuracy']:.3f}", ""),
+            ("AUROC of C for correctness", f"{s['AUROC']:.3f}", "0.90"),
+            ("ECE of C, no rescaling", f"{s['ECE']:.3f}", ""),
+            ("Temperature that minimises ECE", f"{s['T_ece']:.2f}", "4.1"),
+            ("Abstention rate", f"{s['abstain_rate']:.3f}", ""),
+            ("Implicit threshold T50", f"{s['T50']:.3f}", "about 0.77"),
+            ("Policy temperature τ (confidence points)", f"{100 * s['tau']:.1f}", "about 20")]
+    t = pd.DataFrame(rows, columns=["measure", s["model"], "paper, GPT-4o"])
+    return ["## Summary", md_table(t), ""]

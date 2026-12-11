@@ -14,7 +14,7 @@ The items are the paper's own 1000 main and 1000 calibration questions, taken fr
 repository (https://osf.io/resw4) with their option order. Hypotheses and variable definitions
 were written down before the abstention data was looked at, see `PREREGISTRATION.md`.
 
-Results are in `results/report.html` (one file, open in a browser) and `results/REPORT.md`.
+Results are in [`results/REPORT.md`](results/REPORT.md).
 
 ### Requirements
 
@@ -31,6 +31,9 @@ figures and report can be rebuilt from these without an API key:
     .venv/bin/python -m jevconf preflight-report
     .venv/bin/python -m jevconf pilot-report
     .venv/bin/python -m jevconf analyze
+
+`python -m jevconf html` also writes the report as a single HTML file with the figures inside
+(`results/report.html`, not committed), which is handy for sending it to someone.
 
 ### Collecting the data again
 
